@@ -1,6 +1,6 @@
 # 00 Shared: header, footer, service pages
 
-**WBS:** HSP0100 Design system & components
+**WBS:** HSP0100 Design system & components · HSP0176 Sigma fixes (search)
 **Design:** [Figma, HLTHNC_upd-13-oct](https://www.figma.com/design/1A2MbjPP6tOMQTbjfkHC37/HLTHNC_upd-13-oct)
 
 ## Summary
@@ -26,13 +26,29 @@ Not in scope: notification bell, switching between a personal and a provider acc
 
 **User story:** As a visitor, I want to reach search, the AI chat, the providers section and my account from any page, so that I never have to return to the home page to navigate.
 
-**Rules**
-- SH-HDR-01. The menu holds three items: Find care opens `/find-local-care/providers`, Global care opens `/medical-tourism`, For providers opens `/become-provider`.
-- SH-HDR-02. The "Search with AI" button opens the AI chat.
-- SH-HDR-03. A guest sees Log in and Sign up.
-- SH-HDR-04. A patient sees an avatar. The avatar opens a menu: Saved, Appointments, Account settings, Log out.
-- SH-HDR-05. A provider and a facilitator see a role badge next to the logo and Log out.
-- SH-HDR-06. The header has no notification bell and no account switcher.
+#### SH-HDR-01
+[exists] · HSP0100 Header
+The menu holds three items: Find care opens `/find-local-care/providers`, Global care opens `/medical-tourism`, For providers opens `/become-provider`.
+
+#### SH-HDR-02
+[new] · HSP0100 Header
+The "Search with AI" button opens the AI chat.
+
+#### SH-HDR-03
+[exists] · HSP0100 Header
+A guest sees Log in and Sign up.
+
+#### SH-HDR-04
+[change] · HSP0100 Header
+A patient sees an avatar. The avatar opens a menu: Saved, Appointments, Account settings, Log out.
+
+#### SH-HDR-05
+[exists] · HSP0100 Header
+A provider and a facilitator see a role badge ("Provider", "Facilitator") next to the logo and Log out.
+
+#### SH-HDR-06
+[exists] · HSP0100 Header
+The header has no notification bell and no account switcher.
 
 **Acceptance criteria**
 - [ ] Given a guest, when any page opens, then the header shows Log in and Sign up and no avatar.
@@ -46,8 +62,9 @@ Not in scope: notification bell, switching between a personal and a provider acc
 
 **User story:** As a visitor, I want to find site sections, legal pages and social links in the footer, so that I can reach them from any page.
 
-**Rules**
-- SH-FTR-01. The footer holds: site sections, legal pages (Privacy Policy, Terms & Conditions), social links, a block for providers, laid out per the design.
+#### SH-FTR-01
+[change] · HSP0100 Footer with cross-links
+The footer holds site sections, legal pages (Privacy Policy, Terms & Conditions) and a block for providers, laid out per the design.
 
 **Acceptance criteria**
 - [ ] Given any page, when the Privacy Policy or Terms & Conditions link is clicked, then the matching page opens.
@@ -57,12 +74,25 @@ Not in scope: notification bell, switching between a personal and a provider acc
 
 **User story:** As a visitor, I want clear legal pages, a cookie notice and helpful error and empty pages, so that I understand what happened and where to go next.
 
-**Rules**
-- SH-SRV-01. Privacy Policy and Terms & Conditions are separate pages reachable from the footer.
-- SH-SRV-02. A visitor sees a cookie notice.
-- SH-SRV-03. A missing page shows a "page not found" page.
-- SH-SRV-04. A server failure shows an error page.
-- SH-SRV-05. Service pages and empty states use the new design system.
+#### SH-SRV-01
+[new] · HSP0100 Privacy / Terms pages
+Privacy Policy and Terms & Conditions are separate pages reachable from the footer.
+
+#### SH-SRV-02
+[new] · HSP0100 Cookie consent banner
+A visitor sees a cookie notice.
+
+#### SH-SRV-03
+[new] · HSP0100 Error pages 404 / 500 and empty states
+A missing page shows a "page not found" page.
+
+#### SH-SRV-04
+[new] · HSP0100 Error pages 404 / 500 and empty states
+A server failure shows an error page.
+
+#### SH-SRV-05
+[new] · HSP0100 Error pages 404 / 500 and empty states
+Service pages and empty states use the new design system.
 
 **Acceptance criteria**
 - [ ] Given a first visit, when any page opens, then the cookie notice is shown.
@@ -72,9 +102,13 @@ Not in scope: notification bell, switching between a personal and a provider acc
 
 **User story:** As a visitor from a region the service does not cover, I want to see that the site is not available where I am, so that I do not try to use it.
 
-**Rules**
-- SH-GEO-01. A visitor located in Quebec sees a page that explains which regions the service covers instead of the site. The check runs on every page.
-- SH-GEO-02. Providers located in Quebec do not appear in search results or chat suggestions.
+#### SH-GEO-01
+[fix D-07] · HSP0176 Fix: Quebec is not blocked
+A visitor located in Quebec sees a page that explains which regions the service covers instead of the site. The check runs on every page.
+
+#### SH-GEO-02
+[fix D-07] · HSP0176 Fix: Quebec is not blocked
+Providers located in Quebec do not appear in search results or chat suggestions.
 
 **Acceptance criteria**
 - [ ] Given a visitor located in Quebec, when any page opens, then the regional availability page is shown instead of the page.

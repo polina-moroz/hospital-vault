@@ -117,3 +117,49 @@ Partial answers found:
 - PROV-CLM-06: approved application starts on Free (SRS FR-PROV-01a). Upgrade and downgrade question (SRS FR-PROV-12 TBD).
 - README: table of differences from SRS v2.4.
 - Choice made by the BA assistant between two draft options: footer social icons are hidden until answered (draft: no links or hidden).
+
+## Review pass (2026-12-07): labels, WBS lines, file names
+
+Done after a colleague review: rule vs "Until answered" conflicts removed, label and WBS line under each rule, each rule a `####` heading, file names without spaces (00-shared.md ... 04-for-providers.md), AC "no visible delay" replaced with 3 s (Sigma NFR-4.1a), HOME-INFO-05 retired.
+
+Design note (was HOME-INFO-05): photos of people show different ages and ethnicities (product owner side #97, #98).
+
+Jira: the in-scope WBS rows have no Jira keys yet; the WBS line names the story code and the task.
+
+Daily 07.12 (BA retelling, to confirm with the client):
+- Location: browser permission first, then the connection as default, editable (HOME-HERO-06, FC-SRCH-03).
+- Old SEO pages removed (SR-SEO-04). Whether the "+" text depends on filters is still open.
+- Notifications: email and SMS as now.
+- Unclaimed card shows the phone (SR-CARD-05).
+- Global Care untouched. Radius probably removed, still open.
+
+Sources of rules the review asked about:
+- PROV-PLAN-02 renewal and cancel: SRS 2.2.4 and the current site ("Renews at $299/year. Cancel anytime").
+- PROV-PLAN-05: SRS FR-PROV-19. To confirm.
+- SR-CARD-08: SRS FR-PROV-02, works on stage.
+- SR-CARD-10: SRS FR-CHAT-09b. To confirm (stage uses the visitor's country).
+- PROV-CLM-03: SRS FR-PROV-20, not on stage. To confirm.
+- PROV-CLM-07, 08, 09, SR-CARD-11: current site, added from the code check.
+
+Code check of stage (backend and frontend, branch stage), basis of the labels. For development:
+- PROV-PLAN-05: admin edits list and promo price per plan, synced to Stripe (subscription/admin.py, payments/utils.py); the public pricing text is hard-coded (become-provider/_components/constants/pricing.ts).
+- PROV-PLAN-02: Stripe schedule moves renewal to list price (payments/utils.py:413); cancel via scheduled change (payments/views.py:265-330). Live promo value not verified in code.
+- PROV-PLAN-04: confirmation email "Your Subscription Is Active" only when Enhanced, not yet approved, paid period valid (subscription/services.py:35-71). No general receipt.
+- PROV-PLAN-03: Schedule a call points to https://calendly.com/ (constants/links.ts:7); Growth Partner tier is set by admin by hand.
+- PROV-CLM-01/06/09: self sign-up always unapproved, admin approves (user/admin.py:1250-1346); payment step has Skip (ProviderRegistrationPayment.tsx); Free is default tier. Success text "Registration submitted. Thank you for applying..." (messages/en.json SignUpPage.providerRegistration.success). The WBS client-questions tab statement "card and auto-approval" does not match the code.
+- PROV-CLM-02/07/08: provider_claim.py:121-413; SMS path leaves is_approved False, email path auto-approves; no phone gives phone_unclaimable.
+- PROV-CLM-03: no duplicate lookup; sign-up only searches approved clinics by name and city (ClinicSearchPanel.tsx).
+- PROV-CLM-04/05: claim needs is_scraped True; import code not in these repos.
+- SR-CARD-08: user/views.py:544-573. SR-CARD-10: unit by visitor IP country, km when unknown (user/serializers.py:464-477).
+- SR-LIST-05: pins per clinic location, merged by coordinates, up to 300 (ProvidersMap.tsx, GeoPinsMixin).
+- SR-LIST-03: no new patients or date filter in UI; telehealth filter in backend only (user/filters.py:104-136).
+- SR-LIST-04: Recommended = pay-per-lead Enhanced, then tier, then rating; other sorts Highest rated, Most reviewed, Nearest, Available today (user/services/ranking.py).
+- SR-CARD-02/04/09: no slots on cards, "Book Appointment" or "Learn More"; eligibility Enhanced, approved, not on payment hold, schedule with working days; request_only mode (booking_eligibility.py:30-85).
+- FC-SRCH-02: specialty and procedure autocomplete; doctor names in a separate free-text field on results. FC-SRCH-06: Classic / AI toggle (SearchModeToggle.tsx). FC-SRCH-08: label "City (State, Country)". FC-SRCH-09: flat insurance list.
+- FC-LAND-01/06/07/08: grids of 4, not carousels; doctor bookmarks yes, clinic no; guest gets toast "Sign up to save providers", no redirect.
+- SH-GEO: no Quebec handling. SH-HDR-04: avatar menu Settings, My bookings, Bookmarked, Log out; SH-HDR-05 badges "Provider", "Facilitator".
+- HOME-HERO-02/04: text goes to chat as first message; filters not passed, only location. HOME-HERO-06/10: GeoIP country and city only, no state.
+- Doctor profile limits 1 / 10: marketing text only, no enforcement.
+- Badges: "Approved" on result cards, "Approved Provider" on top cards, for approved non-scraped providers regardless of plan; "Claimed" on the profile hero.
+
+Labels not verified in code (set from stage and design review): SH-HDR-01..03, 06; SH-FTR; SH-SRV; HOME-HERO-01, 03, 05, 07, 08, 09; HOME-CAT; HOME-INFO; FC-SRCH-01, 04, 05; FC-LAND-02..05, 09; SR-LIST-01, 02, 06, 07, 10; SR-CARD-01, 03, 06, 07; SR-SEO; PROV-LAND.
