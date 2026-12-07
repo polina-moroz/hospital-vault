@@ -27,6 +27,8 @@ Source keys: BA 04.12 = product owner side answer at the BA session; Client #N =
 
 ## Interim behaviour until the client answers
 
+Since 2026-12-07 these are in the pages as "Until answered" lines under each open question; this list is kept as the source.
+
 - Global care menu item and Global card: leave as now, lead to the current page.
 - Footer: sections, legal and social laid out statically; SEO links block after the answer. Social icons without links or hidden.
 - Service pages: built in the new theme from the design system, no mockups.
@@ -103,3 +105,15 @@ Partial answers found:
 - Old map pin click showed how many providers are in the pin; new Figma lacks it (12-01 timestamp=2880).
 - Provider sign-up and sign-in screens are not designed (12-01 timestamp=3125).
 - A follow-up with the product owner was agreed for Monday 10:00 (2026-12-07); not in Fathom yet.
+
+## Second pass (2026-12-07): added rules and their sources
+
+- HOME-HERO-10, FC-SRCH-10: city shown with state, same-name cities distinct (Sigma A-04, A-05).
+- FC-SRCH-11: AI search applies location and insurance (Sigma A-15). FC-SRCH-12: no false specialty matches (Sigma A-18).
+- FC-LAND-09: no flat list on the landing (SRS FR-DIR-24).
+- SR-LIST-09: distance from the patient's own position, not the city centre (Sigma A-01, A-02). SR-LIST-10: header and count (stage).
+- SR-CARD-10: straight-line distance, miles US, km Canada, hidden without location (SRS FR-CHAT-09b).
+- SH-GEO-02: Quebec providers excluded (SRS FR-GEO-04). NFR: 2 s with any filter (Sigma A-21, A-22, A-23, A-24); dashboards desktop first (SRS 4.7).
+- PROV-CLM-06: approved application starts on Free (SRS FR-PROV-01a). Upgrade and downgrade question (SRS FR-PROV-12 TBD).
+- README: table of differences from SRS v2.4.
+- Choice made by the BA assistant between two draft options: footer social icons are hidden until answered (draft: no links or hidden).

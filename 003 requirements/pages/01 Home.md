@@ -12,7 +12,7 @@ The home page. A visitor describes a problem in their own words and lands in the
 
 In scope: hero search with filters, specialty categories, How it works, AI Navigator, Local and Global cards, the providers block, page meta tags.
 
-Not in scope: dynamic ordering of categories, managing categories by an operator.
+Not in scope: dynamic ordering of categories, managing categories by an operator, the AI chat itself.
 
 ## Definitions
 
@@ -35,11 +35,13 @@ Not in scope: dynamic ordering of categories, managing categories by an operator
 - HOME-HERO-07. Under the search line: "By chatting with us, you are agreeing with our Privacy Policy", with a link to the Privacy Policy.
 - HOME-HERO-08. Voice input (priority: nice to have). The microphone turns speech into text in the search line; the visitor can edit it before submitting. When voice input is not delivered, the microphone icon is not shown.
 - HOME-HERO-09. The insurance filter applies to US locations only.
+- HOME-HERO-10. The prefilled city shows its state or province. Two cities with the same name are told apart by their state or province.
 
 **Acceptance criteria**
 - [ ] Given text and no filters, when the visitor submits, then the AI chat opens with that text as the first message.
 - [ ] Given text and a specialty and an insurance selected, when the visitor submits, then the doctors suggested in the chat have that specialty and accept that insurance.
-- [ ] Given a new visit, when the home page opens, then Near me shows a city; the visitor can replace it with another city.
+- [ ] Given a new visit, when the home page opens, then Near me shows a city with its state or province; the visitor can replace it with another city.
+- [ ] Given a visitor in Portland, Oregon, when the page opens, then Near me shows "Portland, OR", not Portland, Maine.
 - [ ] Given an empty line and no filters, when the visitor presses Enter or the button, then nothing is sent and the page stays.
 - [ ] The Privacy Policy note is shown under the search line and its link opens the Privacy Policy page.
 - [ ] Given a Canadian location, when the filters are shown, then the insurance filter is not shown.
@@ -80,12 +82,19 @@ Not in scope: dynamic ordering of categories, managing categories by an operator
 ## Open questions
 
 - HOME-HERO: Does the hero search lead to the AI chat or to the search results?
+  Until answered: it leads to the AI chat.
 - HOME-HERO: How is the visitor's location set: prefilled from their connection, asked from the browser first, or picked by hand with nothing prefilled?
-- HOME-HERO: What does the visitor see when no location can be detected?
+  Until answered: prefilled from the connection, no browser prompt.
+- HOME-HERO: What does the visitor see when no location can be detected: an empty Near me, or a prompt to pick a region?
+- HOME-HERO: What happens when the chat cannot be reached after submitting?
 - HOME-CAT: Which 6 categories, and which specialties in each?
+  Until answered: the block is laid out; the categories are filled in after the answer.
 - HOME-CAT: Where does a category card lead?
+  Until answered: to the search results filtered by the specialties of that category.
 - HOME-CAT: Is "View all specialties" a page or a drop-down list?
+  Until answered: as in the design.
 - HOME-INFO: Is the Global card shown while Global Care is out of the MVP?
+  Until answered: the card stays and opens the current Global Care page.
 
 **To confirm with the client**
 - HOME-HERO-03: an empty search without filters is not submitted.

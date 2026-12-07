@@ -5,11 +5,11 @@
 
 ## Summary
 
-Elements present on every public page of the new design: the header, the footer, legal and service pages, and the rules shared by all pages. Users: guests, patients, providers, facilitators.
+Elements present on every public page of the new design: the header, the footer, legal and service pages, regional availability, and the rules shared by all pages. Users: guests, patients, providers, facilitators.
 
 ## Scope
 
-In scope: header per role, footer, Privacy and Terms pages, cookie notice, error and empty pages, site-wide language, layout and accessibility rules.
+In scope: header per role, footer, Privacy and Terms pages, cookie notice, error and empty pages, regional availability, site-wide language, layout and accessibility rules.
 
 Not in scope: notification bell, switching between a personal and a provider account, language switcher.
 
@@ -74,28 +74,35 @@ Not in scope: notification bell, switching between a personal and a provider acc
 
 **Rules**
 - SH-GEO-01. A visitor located in Quebec sees a page that explains which regions the service covers instead of the site. The check runs on every page.
+- SH-GEO-02. Providers located in Quebec do not appear in search results or chat suggestions.
 
 **Acceptance criteria**
 - [ ] Given a visitor located in Quebec, when any page opens, then the regional availability page is shown instead of the page.
+- [ ] Given a search in Canada, when the results load, then no provider located in Quebec is listed.
 
 ---
 
 ## NFR
 
 - Language: English only. No language switcher, no language field in forms.
-- Layouts: desktop 1280 px and wider, tablet 768 to 1279 px, mobile 320 to 767 px. The design covers 1024 px and 390 px.
-- Accessibility: WCAG 2.1 AA. Every page has one H1, every meaningful image has alt text, keyboard focus is visible, text contrast is at least 4.5:1.
-- Page load: 3 seconds or less.
-- Search results: shown within 2 seconds for up to 500 matching providers.
+- Layouts: desktop 1280 px and wider, tablet 768 to 1279 px, mobile 320 to 767 px. The design covers 1024 px and 390 px. Provider and admin cabinets: desktop first, readable on mobile.
+- Accessibility: WCAG 2.1 AA. Every page has one H1, every meaningful image has alt text, keyboard navigation works, keyboard focus is visible, text contrast is at least 4.5:1.
+- Page load: 3 seconds or less on a 10 Mbps connection.
+- Search results: shown within 2 seconds for up to 500 matching providers, with any combination of filters (insurance, video visits, available today included).
 - Browsers: the latest two major versions of Chrome, Firefox, Safari and Edge.
 
 ## Open questions
 
 - SH-HDR: Is the Global care menu item shown while Global Care is out of the MVP?
+  Until answered: the item stays and opens the current Global Care page.
 - SH-FTR: Which links make up the footer? Are the SEO cross-links fixed or managed?
+  Until answered: the footer shows sections and legal pages; the SEO link block is not shown.
 - SH-FTR: Which social networks, and their links?
+  Until answered: social icons are not shown.
 - SH-SRV: Who supplies and approves the Privacy and Terms texts?
 - SH-SRV: What choices does the cookie notice give, and when is it shown again?
 - SH-SRV: What do the error and "page not found" pages offer the visitor (links, search)?
 - SH-SRV: The design has no mockups for the "page not found" page, the cookie notice and empty states. When do they arrive?
+  Until answered: these pages are built in the new design system without mockups.
+- SH-GEO: What does the regional availability page say?
 - NFR: The project has no "project standards" page for the DF development standards (security, sign-in, public pages and SEO). Which standards and levels apply?

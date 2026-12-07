@@ -65,6 +65,30 @@ Order of work: home, Find Care, search results, for providers, doctor profile, c
 - **Open questions:** not decided yet. Do not build a guess; ask the BA.
 - **To confirm with the client:** a rule the team works by now; the client may still change it.
 
+## Differences from SRS v2.4
+
+The current site was built to SRS v2.4. The pages above change part of it. Decided: build as the page says. Open: the page holds an open question with the behaviour to keep until it is answered.
+
+| Area | SRS v2.4 | Now | Status | Rule |
+|------|----------|-----|--------|------|
+| Home hero | Tagline, chat search line, suggestion tips, 3 shortcut icons | New hero with Near me, insurance and specialty filters passed into the chat | Decided; chat as the target still to confirm | HOME-HERO |
+| Home categories | Full grid of about 77 specialty cards on Find Care | 6 fixed category cards on Home | Decided; list of 6 open | HOME-CAT |
+| Footer | Privacy, Terms, Become a Provider | Sections, legal pages, social links, providers block | Decided; link list open | SH-FTR |
+| Location | Browser location first, then connection, then a region page | Prefilled from the connection, editable | Open, to confirm | HOME-HERO-06, FC-SRCH-03 |
+| AI search | AI-Mode switch next to Search | No switch: free text runs an AI search | Open, to confirm | FC-SRCH-06 |
+| Hero filters | Insurance, minimum rating, distance radius | Specialty, location, insurance | Open: radius and minimum rating | FC-SRCH |
+| Popular specialties, procedures | Shown on Find Care, lead to specialty and procedure pages | Not in the design | Open | FC-LAND |
+| SEO pages | Separate pages per specialty, procedure, specialty + city | Expandable texts under the results | Decided; details open | SR-SEO |
+| Sort | Rating by default, also distance and number of reviews | Recommended | Open | SR-LIST-04 |
+| Results tabs | All Providers, Bookmarked, My Bookings | Not in the design; appointments in the account menu | Open | SR-LIST, SH-HDR-04 |
+| Pin click | Opens the provider profile | Opens a preview | Decided | SR-LIST-06 |
+| Free and unclaimed cards | Call and Website only, no booking or request | Request appointment on every profile | Open | SR-CARD-05 |
+| Who gets bookings | Enhanced only | Not settled with the client | Open | SR-CARD-04 |
+| Growth Partner | Out of the MVP | Shown on the plans block | Open | PROV-PLAN-03 |
+| Plan badge | "Approved Provider" for Enhanced, none for Free | "Verified" and "Claimed" on the current site | Open | SR-CARD-01, PROV-PLAN |
+| Claim | Phone or email match, then admin check | SMS code or email on the clinic's domain | Open | PROV-CLM-02 |
+| Notifications | Email only | Email and SMS mentioned | Open | README |
+
 ## Links
 
 | What | Link |
