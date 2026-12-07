@@ -60,3 +60,46 @@ Source keys: BA 04.12 = product owner side answer at the BA session; Client #N =
 - Find Care: Classic / AI switch; Classic needs specialty and location, optional distance and insurance; carousels; popular specialties with counts; popular procedures to SEO pages.
 - Results: header like "Dentists in Austin, TX", count, map with Hide map, Recommended sort, tabs All Providers / Bookmarked; order Enhanced, Free, scraped; SEO article, FAQ and city links under the list; booking only from the doctor page.
 - Providers: Free $0, Enhanced $99 per year then $299, Growth Partner custom; sign-up via `/sign-up?role=provider` with admin review; claim by SMS code or email domain; Enhanced via Stripe.
+
+## Cross-check with SRS v2.4 (Drive, SOFTWARE_REQUIREMENTS_SPECIFICATION_v2_4)
+
+Taken into the pages:
+- PROV-PLAN-02, 05: Enhanced $299 list, $99 launch promo, renews at list price, cancel anytime, prices editable by Super Admin (SRS 2.2.4, FR-PROV-19).
+- FC-LAND-08: guest bookmark leads to sign-up (FR-PAT-11).
+- PROV-CLM-03: duplicate lookup by phone and email, "Is this your profile?", manual confirmation (FR-PROV-20).
+- SH-GEO-01: Quebec block page on every page load (FR-GEO-02). Stage does not block today (Sigma D-07).
+- FC-SRCH-08, 09: city or ZIP with "City, ZIP" suggestions (FR-DIR-05); two-level insurance picker (FR-DIR-07, FR-DIR-15).
+- SR-CARD-01, 08, 09: plan badge on Enhanced cards (FR-DIR-09); one card per multi-location provider with nearest location (FR-PROV-02); Enhanced without calendar shows request form (FR-PROF-10).
+- SR-LIST-05: one pin per branch (FR-DIR-16).
+- NFR: search rendering 2 s for 500 providers (4.1), browsers (4.6).
+
+SRS vs newer decisions (kept as open questions):
+- Growth Partner: SRS out of MVP; BA 04.12 retold as "plans unchanged".
+- Free and scraped profiles: SRS contact only (Call, Website); Figma answer #86 says Request appointment on every profile.
+- Badge: SRS "Approved Provider", no credential check, Free has none; stage shows Verified / Claimed.
+- Pin click: SRS opens the profile; Figma thread #89 shows a preview (rule kept: preview).
+- Sort: SRS rating default plus distance and review count; Figma shows Recommended.
+- Location: SRS browser geolocation, then IP, then region page; Sync 07.12 IP only.
+- Claim: SRS phone / email match plus admin check, and asks whether full claim is MVP; stage uses SMS code or email domain.
+- Radius: SRS no fixed radius in results (FR-DIR-11) but a radius filter in the hero (FR-DIR-22).
+- Sign-up message text differs between SRS and stage.
+- Notifications: SRS email only in MVP; project context (04.12) says email and SMS. Affects part 2.
+
+## Fathom calls checked (2026-11-25 to 2026-12-04)
+
+Client calls: BA session 12-04, regroup 11-30. Internal: dailies 12-03, 12-04, kick-off 12-03, FE call 12-01, scope sync 11-27, syncs 11-25, 11-26. Most page questions were not discussed; they stay open.
+
+Partial answers found:
+- Hero target: client "thinking AI chat, let us get back to you" (12-04, https://fathom.video/calls/925593637?timestamp=462). Still open.
+- Categories: client confirmed static top six (12-04, timestamp=660). Internally the BA described them as the most searched, refreshed automatically (12-04 daily, https://fathom.video/calls/923778817?timestamp=2752): conflicts with "static"; the list of six is still open.
+- Launch regions: Ontario confirmed by the client; US state not fixed, Texas only an example (12-04 timestamp=981; 11-30 https://fathom.video/calls/917309649?timestamp=1556).
+- Who gets bookings: client voices differed, free after claim vs unlocked with the paid plan; BA to double-check (12-04 timestamp=1200).
+- Plans: subscriptions with Stripe card in MVP (12-04 timestamp=1428); analytics may be postponed for launch (11-30 timestamp=1250).
+- Claim: "the claim profile still stays the same" (11-30 timestamp=1556). Method not discussed.
+- Location: BA reading of Figma is manual pick, no auto detection (12-01 FE call, https://fathom.video/calls/920332160?timestamp=487). Conflicts with Sync 07.12.
+- Radius: BA said radius from the city centre was the original requirement (12-01 timestamp=533).
+- Find Care main field: BA reads it as keyword search with suggestions, not AI (12-01 timestamp=666). Conflicts with FC-SRCH-06.
+- Privacy and Terms texts do not exist; client has been asked; on the client question list (12-01 timestamp=1440; 12-04 daily timestamp=2577).
+- Old map pin click showed how many providers are in the pin; new Figma lacks it (12-01 timestamp=2880).
+- Provider sign-up and sign-in screens are not designed (12-01 timestamp=3125).
+- A follow-up with the product owner was agreed for Monday 10:00 (2026-12-07); not in Fathom yet.

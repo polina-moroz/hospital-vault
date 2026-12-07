@@ -31,13 +31,13 @@ Not in scope: the booking dialog itself (Booking page), the doctor profile.
 - SR-LIST-02. Above the list: the search field with suggestions (as on Find Care) and filters.
 - SR-LIST-03. Filters: date ("Any day"), New patients, Video visits, in addition to the search values.
 - SR-LIST-04. The list is sorted by Recommended.
-- SR-LIST-05. The map pins are the doctors on the current page of the list.
+- SR-LIST-05. The map shows a pin for each location of the providers on the current page of the list.
 - SR-LIST-06. Clicking a pin opens a preview of that doctor.
 - SR-LIST-07. Each card has a bookmark.
 - SR-LIST-08. When the search fails, the patient sees an error message, never an empty result.
 
 **Acceptance criteria**
-- [ ] Given a results page, when it opens, then each pin on the map belongs to a card on the current page and each card has a pin.
+- [ ] Given a results page, when it opens, then each pin on the map belongs to a provider on the current page and each provider on the page has at least one pin.
 - [ ] Given a results page, when the patient moves to the next page of the list, then the pins change to the doctors of that page.
 - [ ] Given any filter changed, when the results refresh, then both the list and the map change.
 - [ ] Clicking a pin shows the doctor's preview.
@@ -48,7 +48,9 @@ Not in scope: the booking dialog itself (Booking page), the doctor profile.
 **User story:** As a patient, I want to book or request an appointment directly from the results list, so that I don't have to open each profile.
 
 **Rules**
-- SR-CARD-01. The card shows: photo or initials, name, specialty, rating and number of reviews, address, distance, tags New patients and Video visits, bookmark.
+- SR-CARD-01. The card shows: photo or initials, name, specialty, rating and number of reviews, address, distance, tags New patients and Video visits, bookmark. A paid (Enhanced) profile also shows the plan badge.
+- SR-CARD-08. A provider with several locations has one card. The card shows the location nearest to the patient, or the main location when the patient's location is unknown.
+- SR-CARD-09. A paid profile without a synced calendar shows the Request appointment form instead of slots.
 - SR-CARD-02. A doctor with online booking shows days, slots, an In person / Video switch and a Book button.
 - SR-CARD-03. When the chosen visit type is not available, the Book button is inactive.
 - SR-CARD-04. Online booking is available only for a profile that is claimed, verified, on a paid plan and has a synced calendar.
@@ -62,6 +64,8 @@ Not in scope: the booking dialog itself (Booking page), the doctor profile.
 - [ ] Given a doctor with no free slots, when the card is shown, then "View profile" is shown instead of slots.
 - [ ] Given an unclaimed profile, when the card is shown, then no slots and no Book button are shown.
 - [ ] Clicking the doctor's name opens the doctor profile.
+- [ ] Given a provider with two locations, when the results load, then the list shows one card with the nearer address and the map shows two pins.
+- [ ] Given a paid profile without a synced calendar, when the card is shown, then Request appointment is shown and no slots.
 
 ## SR-SEO. SEO block under the results
 
@@ -70,7 +74,7 @@ Not in scope: the booking dialog itself (Booking page), the doctor profile.
 **Rules**
 - SR-SEO-01. Under the results, text sections expand on "+".
 - SR-SEO-02. These sections replace the separate SEO pages.
-- SR-SEO-03. SEO texts exist only for the launch regions, in English.
+- SR-SEO-03. SEO texts exist only for the launch regions (one US state and Ontario), in English.
 
 **Acceptance criteria**
 - [ ] Given a results page in a launch region, when the patient clicks "+", then the section text expands; a second click collapses it.
@@ -80,14 +84,16 @@ Not in scope: the booking dialog itself (Booking page), the doctor profile.
 ## Open questions
 
 - SR-LIST: Results order: paid profiles first, or best match first?
+- SR-LIST: Default sort: Recommended or rating? Do sorting by distance and by number of reviews stay?
 - SR-LIST: New patients and date filters need data that exists only on claimed profiles. What happens to unclaimed profiles when these filters are on?
 - SR-LIST: Is the search radius removed?
 - SR-LIST: Are clinics a separate list, or mixed with doctors? Does the Bookmarked tab stay?
 - SR-LIST: What does an empty result show: nearby cities and related specialties, or a message only? With which text?
 - SR-LIST: What does the pin preview show?
-- SR-CARD: Who receives "Request appointment" on an unclaimed profile?
+- SR-CARD: Does a free or unclaimed profile show Request appointment, or only Call and Website? Who receives a request from an unclaimed profile?
+- SR-CARD: What is the plan badge called (Approved Provider, Verified), and does a free claimed profile show a badge?
 - SR-CARD: Who receives bookings: only paid (Enhanced) profiles, or any claimed profile?
 - SR-CARD: Does the booking dialog open on any page, or only in the profile and the chat? The design has the dialog for mobile only.
 - SR-SEO: Does the text depend on the chosen specialty and city?
 - SR-SEO: What happens to the addresses of the current SEO pages: redirect or removal?
-- SR-SEO: Which US state and which Canadian province launch?
+- SR-SEO: Which US state launches?

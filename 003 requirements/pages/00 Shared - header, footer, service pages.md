@@ -68,6 +68,16 @@ Not in scope: notification bell, switching between a personal and a provider acc
 - [ ] Given a first visit, when any page opens, then the cookie notice is shown.
 - [ ] Given a non-existent address, when it is opened, then the "page not found" page is shown.
 
+## SH-GEO. Regional availability
+
+**User story:** As a visitor from a region the service does not cover, I want to see that the site is not available where I am, so that I do not try to use it.
+
+**Rules**
+- SH-GEO-01. A visitor located in Quebec sees a page that explains which regions the service covers instead of the site. The check runs on every page.
+
+**Acceptance criteria**
+- [ ] Given a visitor located in Quebec, when any page opens, then the regional availability page is shown instead of the page.
+
 ---
 
 ## NFR
@@ -76,6 +86,8 @@ Not in scope: notification bell, switching between a personal and a provider acc
 - Layouts: desktop 1280 px and wider, tablet 768 to 1279 px, mobile 320 to 767 px. The design covers 1024 px and 390 px.
 - Accessibility: WCAG 2.1 AA. Every page has one H1, every meaningful image has alt text, keyboard focus is visible, text contrast is at least 4.5:1.
 - Page load: 3 seconds or less.
+- Search results: shown within 2 seconds for up to 500 matching providers.
+- Browsers: the latest two major versions of Chrome, Firefox, Safari and Edge.
 
 ## Open questions
 

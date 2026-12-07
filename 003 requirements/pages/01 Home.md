@@ -80,7 +80,8 @@ Not in scope: dynamic ordering of categories, managing categories by an operator
 ## Open questions
 
 - HOME-HERO: Does the hero search lead to the AI chat or to the search results?
-- HOME-HERO: Is the visitor's location taken only from their connection, or may the browser ask for the device location?
+- HOME-HERO: How is the visitor's location set: prefilled from their connection, asked from the browser first, or picked by hand with nothing prefilled?
+- HOME-HERO: What does the visitor see when no location can be detected?
 - HOME-CAT: Which 6 categories, and which specialties in each?
 - HOME-CAT: Where does a category card lead?
 - HOME-CAT: Is "View all specialties" a page or a drop-down list?

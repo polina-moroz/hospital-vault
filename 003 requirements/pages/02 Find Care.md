@@ -28,6 +28,8 @@ Not in scope: the search results page ([03 Search results](03%20Search%20results
 
 **Rules**
 - FC-SRCH-01. The form has three fields: specialty, procedure or doctor name; location; insurance.
+- FC-SRCH-08. Location accepts a city or a ZIP / postal code. Suggestions show as "City, ZIP".
+- FC-SRCH-09. Insurance is picked in two steps: carrier, then plan.
 - FC-SRCH-02. While the patient types in the first field, a drop-down suggests matching specialties, procedures and doctor names.
 - FC-SRCH-03. Location is prefilled with the city detected from the patient's connection. The patient can change it.
 - FC-SRCH-04. Insurance applies to US locations only.
@@ -40,6 +42,8 @@ Not in scope: the search results page ([03 Search results](03%20Search%20results
 - [ ] Given a new visit, when the page opens, then the location field shows a city and the patient can replace it.
 - [ ] Given a specialty, a location and an insurance, when the patient submits, then the results page opens with those three values shown in its filters.
 - [ ] Given a Canadian location, when the form is shown, then the insurance field is not shown.
+- [ ] Given the patient types a ZIP code, when suggestions open, then they show as "City, ZIP".
+- [ ] Given the patient picks a carrier, when the insurance list opens, then it shows that carrier's plans.
 - [ ] Given free text in the first field, when the patient submits, then the results match the meaning of the text.
 - [ ] Given the AI search is unavailable, when the patient submits free text, then an error message is shown, not an empty result.
 
@@ -55,23 +59,26 @@ Not in scope: the search results page ([03 Search results](03%20Search%20results
 - FC-LAND-05. The block "Make time for a check-up" has an "Explore primary care" button. It opens the search results with the primary care filter applied.
 - FC-LAND-06. A doctor bookmark works as today: the bookmarked doctor appears in the patient's Saved list.
 - FC-LAND-07. A clinic bookmark (priority: nice to have) adds the clinic to the patient's Saved list.
+- FC-LAND-08. A guest who clicks a bookmark is taken to sign-up.
 
 **Acceptance criteria**
 - [ ] Given the page opens, when the carousels load, then they show doctors and clinics with no visible delay.
 - [ ] Given a doctor with no free slots, when the card is shown, then it has "View profile".
 - [ ] Clicking "Explore primary care" opens the results with the primary care filter selected.
 - [ ] Given a signed-in patient, when they bookmark a doctor, then the doctor appears in Saved.
+- [ ] Given a guest, when they click a bookmark, then the sign-up page opens.
 
 ---
 
 ## Open questions
 
-- FC-SRCH: Is the Distance field removed?
+- FC-SRCH: Is the Distance field removed? If it stays, is the radius counted from the city centre, and are results outside it shown further down?
+- FC-SRCH: How is the location set: prefilled from the connection, asked from the browser first, or picked by hand?
+- FC-SRCH: Does the main field search by doctor name?
 - FC-LAND: Which rule puts a doctor or clinic into the "highly rated" carousels?
 - FC-LAND: Is the insurance page part of the MVP? May third-party insurer logos be shown?
 - FC-LAND: The design has no "Most popular specialties" and "Most popular procedures" blocks, which lead to the SEO pages. Do they stay?
 - FC-LAND: Is a "not medical advice" disclaimer shown under the search? With which text?
-- FC-LAND: What does a guest see after clicking a bookmark: sign-in, or sign-up?
 
 **To confirm with the client**
 - FC-SRCH-03: location is prefilled with the city detected from the connection.

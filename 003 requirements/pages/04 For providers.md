@@ -43,14 +43,16 @@ Not in scope: the provider cabinet (keeps its current function, takes the new st
 **User story:** As a provider, I want to choose a plan and pay by card, so that I get more patients and visibility.
 
 **Rules**
-- PROV-PLAN-01. Free, $0: claim, Claimed badge, limited profile editing, 1 doctor profile.
-- PROV-PLAN-02. Enhanced, $99 per year, then $299: Verified badge, leads, priority in AI results, pay-per-lead as an option, photos and video, up to 10 doctor profiles, booking form, analytics.
+- PROV-PLAN-01. Free, $0: claim, limited profile editing, 1 doctor profile.
+- PROV-PLAN-02. Enhanced: $299 per year list price, $99 per year launch price. The subscription renews at the list price; the plans block says "Renews at $299/year". The provider can cancel at any time. Includes: plan badge, leads, priority in AI results, pay-per-lead as an option, photos and video, up to 10 doctor profiles, booking form, analytics.
+- PROV-PLAN-05. A Super Admin changes the list price and the launch price; the plans block shows the new prices without a release.
 - PROV-PLAN-03. Growth Partner, custom price: the "Schedule a call" button opens the client's call-booking page.
 - PROV-PLAN-04. Enhanced is paid by card through Stripe. After payment the provider's plan changes to Enhanced and the provider gets a confirmation email.
 
 **Acceptance criteria**
 - [ ] The plans block shows Free, Enhanced and Growth Partner with the prices and items in PROV-PLAN-01 to 03.
 - [ ] Given a provider on Free, when they pay for Enhanced by card, then their plan shows Enhanced and a confirmation email arrives.
+- [ ] Given a Super Admin changes the launch price, when the providers page opens, then the plans block shows the new price.
 - [ ] Given a failed card payment, when the provider returns to the site, then their plan stays Free.
 - [ ] Clicking "Schedule a call" opens the client's call-booking page, not a placeholder.
 
@@ -61,12 +63,13 @@ Not in scope: the provider cabinet (keeps its current function, takes the new st
 **Rules**
 - PROV-CLM-01. Provider sign-up creates an application for admin review. The provider sees "Submit your details for admin review".
 - PROV-CLM-02. A profile is claimed by a code sent by SMS or by an email address on the clinic's domain.
-- PROV-CLM-03. At sign-up and at claim, a possible duplicate of an existing profile is detected.
+- PROV-CLM-03. At sign-up, an existing profile with the same phone or email is looked up. When one is found, the provider sees it with the question "Is this your profile?" and confirms or declines it. Nothing is linked without the provider's confirmation.
 - PROV-CLM-04. A claimed profile cannot be claimed again, including after a data import.
 - PROV-CLM-05. A data import does not overwrite the provider's own edits.
 
 **Acceptance criteria**
 - [ ] Given a provider signs up, when they submit, then they see "Submit your details for admin review" and the application appears for the admin.
+- [ ] Given an existing profile with the same phone, when the provider signs up, then they see that profile with "Is this your profile?".
 - [ ] Given a correct SMS code, when the provider enters it, then the profile becomes theirs.
 - [ ] Given an email on the clinic's domain, when the provider confirms it, then the profile becomes theirs.
 - [ ] Given a claimed profile, when a data import runs and another person tries to claim it, then the claim is refused.
@@ -83,7 +86,10 @@ Not in scope: the provider cabinet (keeps its current function, takes the new st
 - PROV-PLAN: The address of the client's call-booking page.
 - PROV-PLAN: After the call, how does a provider get the Growth Partner plan?
 - PROV-PLAN: Which plan items work at launch (for example analytics, pay-per-lead)? An item that does not work: removed from the list?
-- PROV-PLAN: When does the $299 price apply to Enhanced?
+- PROV-PLAN: Is Growth Partner part of the MVP?
+- PROV-PLAN: Does a free claimed profile show a badge? What is the paid plan badge called (Approved Provider, Verified)?
 - PROV-PLAN: What does the provider see after a failed card payment?
+- PROV-CLM: How does a provider prove a profile is theirs: SMS code, email on the clinic's domain, or a phone / email match checked by an admin?
+- PROV-CLM: After sign-up, which message does the provider see: "Submit your details for admin review" or "Provider accounts require admin approval before going live."?
 - PROV-CLM: Is the new claim and subscription model still planned?
 - PROV-CLM: Is identity and licence verification in the MVP? What does the Verified badge mean without it?
