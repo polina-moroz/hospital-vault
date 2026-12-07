@@ -1,6 +1,6 @@
 # Pages part 1 (00-04): working notes
 
-Working notes beside the page requirements in [pages](../003%20requirements/pages/). Not a requirement. Holds sources, interim behaviour until the client answers, BA proposals, related Sigma and Jira items, current state on stage.
+Working notes beside the page requirements in [pages](https://github.com/dataforest-ai/hospital_ba/tree/main/live/pages). Not a requirement. Holds sources, interim behaviour until the client answers, BA proposals, related Sigma and Jira items, current state on stage.
 
 Source keys: BA 04.12 = product owner side answer at the BA session; Client #N = client answer in Figma comment thread N; Designer #N = designer answer in thread N; Sync 07.12 = agreement between the BA and frontend, not confirmed by the client (rule now, on the confirmation list).
 

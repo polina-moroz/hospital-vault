@@ -2,14 +2,6 @@
 
 Published deliverables: FRDs, user flows, roadmap, WBS, walkthroughs.
 
-## MVP scope
+## Pages and MVP scope
 
-- [mvp-scope](mvp-scope.md)
-
-## Pages (description for development and QA)
-
-- [00 Shared - header, footer, service pages](pages/00-shared.md)
-- [01 Home](pages/01-home.md)
-- [02 Find Care](pages/02-find-care.md)
-- [03 Search results](pages/03-search-results.md)
-- [04 For providers](pages/04-for-providers.md)
+Requirements for development and QA live in the shared repo, folder `live/`: https://github.com/dataforest-ai/hospital_ba (pages in `live/pages/`, MVP scope in `live/mvp-scope.md`). Changes go there through a pull request. This vault keeps working notes only.

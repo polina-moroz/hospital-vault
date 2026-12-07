@@ -1,6 +1,6 @@
 # MVP scope: sources from calls
 
-Working notes beside [mvp-scope](../003%20requirements/mvp-scope.md). Not a requirement. Statements from Fathom calls, checked against transcripts. Speaker labels in the client calls are unreliable; the role is set by content. The 12-04 verdicts wait for the client project lead.
+Working notes beside [mvp-scope](https://github.com/dataforest-ai/hospital_ba/blob/main/live/mvp-scope.md). Not a requirement. Statements from Fathom calls, checked against transcripts. Speaker labels in the client calls are unreliable; the role is set by content. The 12-04 verdicts wait for the client project lead.
 
 Voice input and clinic bookmarks: "cut if costly" (client 12-04). Growth Partner, video visit and launch state questions come from the pages, not from the calls.
 
