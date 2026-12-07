@@ -1,0 +1,79 @@
+# 02 Find Care
+
+**WBS:** HSP0109 Find Care: new design & features · HSP0176 Sigma fixes (search) · HSP0110 Search: QA check of existing logic
+**Design:** [Figma desktop](https://www.figma.com/design/1A2MbjPP6tOMQTbjfkHC37/HLTHNC_upd-13-oct?node-id=40000635-25951) · [Figma 1024 / 390](https://www.figma.com/design/1A2MbjPP6tOMQTbjfkHC37/HLTHNC_upd-13-oct?node-id=40001167-87510)
+**Page:** `/en/find-local-care/providers`
+
+## Summary
+
+The search landing for local care. A patient searches for a doctor by specialty, procedure or name, location and insurance, or browses highly rated doctors and clinics nearby.
+
+## Scope
+
+In scope: the search form, highly rated doctor and clinic carousels, the insurers block, the check-up block, bookmarks on cards.
+
+Not in scope: the search results page ([03 Search results](03%20Search%20results.md)).
+
+## Definitions
+
+- **Classic search:** a search where every field holds a value picked from its list.
+- **AI search:** a search where the main field holds free text.
+- **Claimed profile:** a doctor or clinic profile taken over by its owner.
+
+---
+
+## FC-SRCH. Search form
+
+**User story:** As a patient who knows what I need, I want to enter a specialty or doctor name, a location and my insurance, so that I get a list of matching doctors.
+
+**Rules**
+- FC-SRCH-01. The form has three fields: specialty, procedure or doctor name; location; insurance.
+- FC-SRCH-02. While the patient types in the first field, a drop-down suggests matching specialties, procedures and doctor names.
+- FC-SRCH-03. Location is prefilled with the city detected from the patient's connection. The patient can change it.
+- FC-SRCH-04. Insurance applies to US locations only.
+- FC-SRCH-05. Submitting opens the search results page with the same values applied.
+- FC-SRCH-06. Free text in the first field runs an AI search. Values picked only from the lists run a classic search. The page shows no Classic / AI switch.
+- FC-SRCH-07. When the AI search fails, the patient sees an error message, never "nothing found".
+
+**Acceptance criteria**
+- [ ] Given the patient types "card", when the drop-down opens, then it lists matching specialties, procedures and doctor names.
+- [ ] Given a new visit, when the page opens, then the location field shows a city and the patient can replace it.
+- [ ] Given a specialty, a location and an insurance, when the patient submits, then the results page opens with those three values shown in its filters.
+- [ ] Given a Canadian location, when the form is shown, then the insurance field is not shown.
+- [ ] Given free text in the first field, when the patient submits, then the results match the meaning of the text.
+- [ ] Given the AI search is unavailable, when the patient submits free text, then an error message is shown, not an empty result.
+
+## FC-LAND. Landing blocks
+
+**User story:** As a patient, I want to see highly rated doctors and clinics near me without typing a query, so that I can start browsing right away.
+
+**Rules**
+- FC-LAND-01. Two carousels: highly rated doctors and highly rated clinics near the patient's location.
+- FC-LAND-02. A card shows: photo or initials, name, specialty, rating, address, bookmark.
+- FC-LAND-03. A doctor with no free slots has a "View profile" button on the card.
+- FC-LAND-04. The block "Covered by leading insurers" shows insurer logos and a button that opens the insurance page.
+- FC-LAND-05. The block "Make time for a check-up" has an "Explore primary care" button. It opens the search results with the primary care filter applied.
+- FC-LAND-06. A doctor bookmark works as today: the bookmarked doctor appears in the patient's Saved list.
+- FC-LAND-07. A clinic bookmark (priority: nice to have) adds the clinic to the patient's Saved list.
+
+**Acceptance criteria**
+- [ ] Given the page opens, when the carousels load, then they show doctors and clinics with no visible delay.
+- [ ] Given a doctor with no free slots, when the card is shown, then it has "View profile".
+- [ ] Clicking "Explore primary care" opens the results with the primary care filter selected.
+- [ ] Given a signed-in patient, when they bookmark a doctor, then the doctor appears in Saved.
+
+---
+
+## Open questions
+
+- FC-SRCH: Is the Distance field removed?
+- FC-LAND: Which rule puts a doctor or clinic into the "highly rated" carousels?
+- FC-LAND: Is the insurance page part of the MVP? May third-party insurer logos be shown?
+- FC-LAND: The design has no "Most popular specialties" and "Most popular procedures" blocks, which lead to the SEO pages. Do they stay?
+- FC-LAND: Is a "not medical advice" disclaimer shown under the search? With which text?
+- FC-LAND: What does a guest see after clicking a bookmark: sign-in, or sign-up?
+
+**To confirm with the client**
+- FC-SRCH-03: location is prefilled with the city detected from the connection.
+- FC-SRCH-05: the search opens the results page.
+- FC-SRCH-06: free text runs an AI search, list values run a classic search, no switch on the page.

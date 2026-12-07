@@ -1,0 +1,89 @@
+# 00 Shared: header, footer, service pages
+
+**WBS:** HSP0100 Design system & components
+**Design:** [Figma, HLTHNC_upd-13-oct](https://www.figma.com/design/1A2MbjPP6tOMQTbjfkHC37/HLTHNC_upd-13-oct)
+
+## Summary
+
+Elements present on every public page of the new design: the header, the footer, legal and service pages, and the rules shared by all pages. Users: guests, patients, providers, facilitators.
+
+## Scope
+
+In scope: header per role, footer, Privacy and Terms pages, cookie notice, error and empty pages, site-wide language, layout and accessibility rules.
+
+Not in scope: notification bell, switching between a personal and a provider account, language switcher.
+
+## Definitions
+
+- **Guest:** a visitor who is not signed in.
+- **Patient:** a signed-in user with a personal account.
+- **Provider:** a signed-in doctor or clinic account.
+- **Facilitator:** a signed-in medical facilitator account.
+
+---
+
+## SH-HDR. Header
+
+**User story:** As a visitor, I want to reach search, the AI chat, the providers section and my account from any page, so that I never have to return to the home page to navigate.
+
+**Rules**
+- SH-HDR-01. The menu holds three items: Find care opens `/find-local-care/providers`, Global care opens `/medical-tourism`, For providers opens `/become-provider`.
+- SH-HDR-02. The "Search with AI" button opens the AI chat.
+- SH-HDR-03. A guest sees Log in and Sign up.
+- SH-HDR-04. A patient sees an avatar. The avatar opens a menu: Saved, Appointments, Account settings, Log out.
+- SH-HDR-05. A provider and a facilitator see a role badge next to the logo and Log out.
+- SH-HDR-06. The header has no notification bell and no account switcher.
+
+**Acceptance criteria**
+- [ ] Given a guest, when any page opens, then the header shows Log in and Sign up and no avatar.
+- [ ] Given a signed-in patient, when the avatar is clicked, then the menu shows Saved, Appointments, Account settings, Log out.
+- [ ] Given a signed-in patient, when Saved or Appointments is clicked, then the matching account page opens.
+- [ ] Given a signed-in provider or facilitator, when any page opens, then the role badge is shown next to the logo.
+- [ ] For every role, the header shows no bell and no account switcher.
+- [ ] Each menu item opens the address in SH-HDR-01.
+
+## SH-FTR. Footer
+
+**User story:** As a visitor, I want to find site sections, legal pages and social links in the footer, so that I can reach them from any page.
+
+**Rules**
+- SH-FTR-01. The footer holds: site sections, legal pages (Privacy Policy, Terms & Conditions), social links, a block for providers, laid out per the design.
+
+**Acceptance criteria**
+- [ ] Given any page, when the Privacy Policy or Terms & Conditions link is clicked, then the matching page opens.
+- [ ] Each footer link opens its page; no link leads to an error page.
+
+## SH-SRV. Legal and service pages
+
+**User story:** As a visitor, I want clear legal pages, a cookie notice and helpful error and empty pages, so that I understand what happened and where to go next.
+
+**Rules**
+- SH-SRV-01. Privacy Policy and Terms & Conditions are separate pages reachable from the footer.
+- SH-SRV-02. A visitor sees a cookie notice.
+- SH-SRV-03. A missing page shows a "page not found" page.
+- SH-SRV-04. A server failure shows an error page.
+- SH-SRV-05. Service pages and empty states use the new design system.
+
+**Acceptance criteria**
+- [ ] Given a first visit, when any page opens, then the cookie notice is shown.
+- [ ] Given a non-existent address, when it is opened, then the "page not found" page is shown.
+
+---
+
+## NFR
+
+- Language: English only. No language switcher, no language field in forms.
+- Layouts: desktop 1280 px and wider, tablet 768 to 1279 px, mobile 320 to 767 px. The design covers 1024 px and 390 px.
+- Accessibility: WCAG 2.1 AA. Every page has one H1, every meaningful image has alt text, keyboard focus is visible, text contrast is at least 4.5:1.
+- Page load: 3 seconds or less.
+
+## Open questions
+
+- SH-HDR: Is the Global care menu item shown while Global Care is out of the MVP?
+- SH-FTR: Which links make up the footer? Are the SEO cross-links fixed or managed?
+- SH-FTR: Which social networks, and their links?
+- SH-SRV: Who supplies and approves the Privacy and Terms texts?
+- SH-SRV: What choices does the cookie notice give, and when is it shown again?
+- SH-SRV: What do the error and "page not found" pages offer the visitor (links, search)?
+- SH-SRV: The design has no mockups for the "page not found" page, the cookie notice and empty states. When do they arrive?
+- NFR: The project has no "project standards" page for the DF development standards (security, sign-in, public pages and SEO). Which standards and levels apply?
