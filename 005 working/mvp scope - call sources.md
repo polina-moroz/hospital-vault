@@ -128,3 +128,18 @@ Voice input and clinic bookmarks: "cut if costly" (client 12-04). Growth Partner
 |---|---|---|---|---|---|---|
 | Platform | Local vs Global separation | Same backend and frontend, different site sections; client open to exploring separate parts so a local-care outage does not affect Global Care, and to different regulations. "Everything is the same, and everything is the same back-end, same front-end" / "it's a good question to explore" | Undecided | client | 2026-11-30 | [42:42](https://fathom.video/calls/917309649?timestamp=2562), [44:13](https://fathom.video/calls/917309649?timestamp=2653) |
 | Platform | Security fixes | Security and stabilisation fixes from the vendor audit come before launch, at DF's cost. (agreed by client) | MVP (precondition) | DF commitment, client agreed | 2026-11-30 | [07:26](https://fathom.video/calls/917309649?timestamp=446) |
+
+## Client data spec (Drive: Hospital.com_Directory_Data_Spec.xlsx, client side, last change 2026-12-04)
+
+https://docs.google.com/spreadsheets/d/1BIAygZC_8ciW3naGv86iOFMXMfLuVf3S/edit
+
+- Rollout tab: phase 1 US all states, all specialties; phase 2 Ontario clinics only, no practitioners, Tier 1 specialties (dental first); phase 3 rest of Canada except Quebec, clinics only. Conflicts with the calls (one US state + Ontario): open question in mvp-scope.
+- US clinics: calendar "No booking on day 1" (taken as: clinics have no booking at launch).
+- Ratings: aggregate of Zocdoc, Healthgrades, WebMD (+ Google Maps for clinics) and own reviews; Canada: Google Places live with source label, not stored.
+- Review summary label: "AI summary of patient feedback from other sites"; report / removal link.
+- Claimed-only fields: email, calendar link, visit reasons, awards, care philosophy, languages, next appointment, accepting new patients, appointment types, amenities, payment methods.
+- last_verified_at shown on profiles.
+- Canada calendar: "Book on clinic site" link only, never scraped availability.
+- Insurance: from Zocdoc; normalized carrier and plan list for filters (supports FC-SRCH-09).
+- Default procedures and conditions per specialty: separate client list on the client's SharePoint (link in the spec, not opened).
+- Matching: auto-publish at score 0.90+, 0.70 to 0.89 manual review, below discard; trap filter drops records with no independent match.

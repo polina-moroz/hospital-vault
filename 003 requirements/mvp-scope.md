@@ -23,6 +23,10 @@ What goes into the first launch, what moves to phase 2, what is cut if it costs 
 | Notifications | Email and SMS | |
 | Data | Doctors and clinics from US public registries (NPPES, CMS); records not found there are set aside for review; texts from other sites only rewritten, never copied | |
 | Data | The client owns and has access to all data and accounts | |
+| Data | Rating is an average of reviews from other sites plus Hospital.com's own; review texts are shown only as an AI summary labelled as such | |
+| Data | Slots, languages, accepting new patients, awards, visit reasons exist only on claimed profiles | |
+| Data | A profile shows the date it was last checked | |
+| Booking | Clinics have no booking at launch | |
 
 ## Phase 2
 
@@ -64,3 +68,5 @@ What goes into the first launch, what moves to phase 2, what is cut if it costs 
 - Do local care and Global Care stay one site, or become separate parts?
 - Is a video visit only a booking type, or a call inside the site?
 - Which US state launches?
+- Ontario at launch: clinics only, without doctors (client data spec), or clinics and doctors?
+- US data: the client data spec imports all states; are the pages, search and SEO limited to the launch state?
