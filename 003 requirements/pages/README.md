@@ -15,6 +15,9 @@ The site is being moved to a new design page by page, with bug fixes and securit
 
 ## Phase 1 (MVP)
 
+Full list of what is in, postponed and not decided: [mvp-scope](../mvp-scope.md).
+
+
 - New site design.
 - Home: search leads to the AI chat.
 - Find Care: search, results, doctor and clinic profiles.

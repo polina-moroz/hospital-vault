@@ -2,6 +2,10 @@
 
 Published deliverables: FRDs, user flows, roadmap, WBS, walkthroughs.
 
+## MVP scope
+
+- [mvp-scope](mvp-scope.md)
+
 ## Pages (description for development and QA)
 
 - [00 Shared - header, footer, service pages](pages/00-shared.md)
