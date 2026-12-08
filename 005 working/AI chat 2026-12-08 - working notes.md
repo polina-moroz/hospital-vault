@@ -37,3 +37,14 @@ Sources: Drive folder "AI chatbot и гардрейлы" (index, email texts, la
 ## For the client question list
 
 Already in WBS tab: 16, 17, 18, 19, 20, 21. New from this pass: crisis line, acceptance record retention, drug interactions, identifier handling, who runs adversarial testing and client access to instructions, phase 2 compliance logging OK, chat search by name and by place, one or two checkboxes, booking consent wording.
+
+## Links
+
+- Drive folder: https://drive.google.com/drive/folders/1qUiU-_yrs6FPg4vcb62mbbHQRfSNENar
+- Index: https://docs.google.com/document/d/1AJ9QV8rVveKYemx2OcNVRCgmTgHFZcXL0ldmpr8J4ls/edit
+- Email texts: https://docs.google.com/document/d/1SDdIsSfbGXJIzJBUS2AGiMS-5h9-tbqsCjbVzRJnKGU/edit
+- Sample Guardrails (lawyer, 26.05): https://docs.google.com/document/d/1sfYso5MrCKQ4Z0koVf4eXBRG8IlhJcNC/edit
+- Breaking Guardrails Examples: https://drive.google.com/file/d/1qL2DnvKeaT0CHKAN5850RHkpQLRAERkJ/view
+- EH0122 AI Chatbots in Health Care: https://drive.google.com/file/d/1ZjgVg8X-x7cE9XVFAwGlLiKmDBXEBg9g/view
+- Chat mockups 11.05: https://drive.google.com/file/d/1C1ub3ueIdzefN4ycQ9O-6JS7M_cyIygI/view (notes), https://drive.google.com/file/d/11CUbNK580tOQoJk_SJvRj0_fPoXWXb7K/view (final)
+- Daily 08.12: https://fathom.video/calls/927137968 (ToS from 19:00, compliance tags 28:00, chat 36:00, booking and name search in chat 53:00)
