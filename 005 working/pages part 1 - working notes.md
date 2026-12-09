@@ -12,7 +12,6 @@ Source keys: BA 04.12 = product owner side answer at the BA session; Client #N =
 | HOME-HERO-04 | Filters go into the chat (also BA 04.12) |
 | HOME-HERO-06, FC-SRCH-03 | Location prefilled from the connection, editable |
 | FC-SRCH-05 | Find Care search opens the results page |
-| FC-SRCH-06 | Free text runs AI search, list values run classic search, no switch |
 | SR-SEO-01..03 | Expandable "+" texts replace SEO pages (product owner words 04.12, retold) |
 
 ## Sources of rules
@@ -100,7 +99,7 @@ Partial answers found:
 - Claim: "the claim profile still stays the same" (11-30 timestamp=1556). Method not discussed.
 - Location: BA reading of Figma is manual pick, no auto detection (12-01 FE call, https://fathom.video/calls/920332160?timestamp=487). Conflicts with Sync 07.12.
 - Radius: BA said radius from the city centre was the original requirement (12-01 timestamp=533).
-- Find Care main field: BA reads it as keyword search with suggestions, not AI (12-01 timestamp=666). Conflicts with FC-SRCH-06.
+- Find Care main field: BA reads it as keyword search with suggestions, not AI (12-01 timestamp=666). Resolved 2026-12-09: switch off by default, keyword search; name search for doctors and clinics, also in the chat (PR 13).
 - Privacy and Terms texts do not exist; client has been asked; on the client question list (12-01 timestamp=1440; 12-04 daily timestamp=2577).
 - Old map pin click showed how many providers are in the pin; new Figma lacks it (12-01 timestamp=2880).
 - Provider sign-up and sign-in screens are not designed (12-01 timestamp=3125).
