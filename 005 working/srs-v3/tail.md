@@ -12,7 +12,6 @@
 - Availability: 99.5% per month, scheduled maintenance excluded.
 - Scheduled maintenance runs between 02:00 and 06:00 Eastern Time. Providers are told by email 24 hours before.
 - Data is backed up more often than once a day; copies are kept in a second region; a restore is tested before launch.
-- [TBD] Recovery time after a failure, and the most data that may be lost (hours).
 - A release goes out only after its checks pass.
 - [Phase 2] The site keeps working when one data centre fails; releases without downtime.
 
@@ -30,11 +29,10 @@
 - Every key and secret is held in Hospital.com's own cloud account and can be changed; the platform restarts without the vendor.
 - Signing keys that were publicly downloadable are replaced; sessions opened with them are ended; their misuse is checked.
 - Only genuine events from the payment provider change a plan; each payment event is counted once. Deleting a provider account ends the paid subscription.
-- An incident response plan covers breach notification under HIPAA and PHIPA (section 9.3.2).
 
 ## 4.4 Compliance
 
-HIPAA (US) and PHIPA (Ontario), per the legal gap analysis (section 9.2). Audit records are kept for at least 6 years. Data stays in the user's country: Canada for Canadian users, the US for US users.
+HIPAA (US) and PHIPA (Ontario). Audit records are kept for at least 6 years. Data stays in the user's country: Canada for Canadian users, the US for US users.
 
 ## 4.5 Confirmation of destructive actions
 
@@ -56,7 +54,7 @@ Each outside service is named with what the product sends and receives and what 
 
 Writes the AI chat answers (section 3.8) and runs AI search (sections 3.2, 3.3). Receives the message text and the context of the chat; never receives payment data. A BAA with Anthropic covers this use; message content is not used to train models.
 
-When it does not answer: the chat retries once, then shows "Our health assistant is temporarily unavailable. Please try again or browse our provider directory." AI search falls back to classic search. [TBD] Is the AI search fallback shown to the patient with a message?
+When it does not answer: the chat retries once, then shows "Our health assistant is temporarily unavailable. Please try again or browse our provider directory." AI search falls back to classic search.
 
 ## 5.2 Twilio
 
@@ -64,7 +62,7 @@ When it does not answer: the chat retries once, then shows "Our health assistant
 - Gives every paid provider a tracking number and forwards calls to the provider's own number; the call date, time, duration and status are recorded (section 3.11.2).
 - [TBD] Booking confirmations and reminders by text message.
 
-When it does not answer: calls are still forwarded. [TBD] Is the admin told when a call is not recorded?
+When it does not answer: calls are still forwarded.
 
 ## 5.3 Stripe
 
@@ -90,8 +88,6 @@ When it does not answer: the map is hidden; results show as a list; a profile sh
 ## 5.6 Email
 
 Sends every message in section 3.15. Messages carry no reason for a visit and no other free text from the patient.
-
-[TBD] Is a failed email sent again?
 
 # 6. System Constraints
 
@@ -125,8 +121,6 @@ Location detected from the connection, chosen location, guest session, chat of t
 
 Email, password, first name, last name, location, photo, email switches, chat history with consent, what the AI assistant remembered, appointments, saved doctors and clinics, Terms and Privacy acceptance.
 
-[TBD] Patient reviews of doctors and clinics: which data is kept.
-
 ### 8.1.3 Provider: doctor
 
 Account holder, profile fields, locations with address, phone and website, schedule per location, booking mode, cancellation window, plan, subscription status and renewal date, card details kept by Stripe, appointments and requests, profile change requests, tracking number and call records.
@@ -153,14 +147,10 @@ Chats, symptom descriptions and what the AI assistant remembered are kept apart 
 
 ## 8.3 Data Retention
 
-- [TBD] A deleted patient's appointments and other records (ACC-PRV-05).
-- [TBD] A signed-in patient's chats.
-- [TBD] Terms and Privacy acceptance records.
-- [TBD] Guest data after the guest session ends, other than the chat.
 - Provider data: for the subscription and the period the law requires.
 - Lead, payment and invoice records: per tax and business-record requirements.
 - Audit records: at least 6 years.
-- [TBD] How often collected data is refreshed (section 3.16.4).
+- Retention periods for patient data, chats and consent records follow the Privacy Policy.
 
 ## 8.4 Access Control Matrix
 
@@ -182,11 +172,6 @@ Chats, symptom descriptions and what the AI assistant remembered are kept apart 
 - **Google Maps:** coordinates only.
 - **Email service:** recipient address and message text without visit reasons.
 - **Facilitators:** [Phase 2] Global Care inquiry data only.
-
-## 8.6 Open Data Questions
-
-- [TBD] A doctor's calendar connection expires while a patient is booking: what does the patient see?
-- [TBD] The visitor's connection location changes during a visit (VPN): do the results follow the new location?
 
 # 9. Legal and Compliance
 
@@ -215,29 +200,4 @@ A guest uses the AI chat after accepting the Terms, within a message limit; the 
 ### 9.1.6 Medication References
 
 The assistant may name medication categories and active ingredients for general education, with a disclaimer. It gives no advice to a specific person on taking, avoiding, switching or dosing a medicine (section 3.8.5).
-
-## 9.2 Must Resolve Before MVP
-
-- **9.2.1 HIPAA gap analysis.** [TBD] Are kept chats PHI? BAAs with Anthropic and AWS in either case.
-- **9.2.2 PHIPA gap analysis (Ontario).** [TBD] Lawful authority, retention, consent and safeguards in the Privacy Policy; privacy officer named before the Ontario launch.
-- **9.2.3 AI disclaimer wording.** [TBD] The text of the chat disclaimer, for legal approval.
-- **9.2.4 BAAs.** [TBD] Anthropic and AWS signed; others only where they receive health data.
-- **9.2.5 Rights to collected data.** [TBD] Terms of use of each source whose data is shown (ZocDoc, Healthgrades, RateMDs, Yelp, Google Maps).
-- **9.2.6 Retention periods.** [TBD] Section 8.3, to match the Privacy Policy.
-- **9.2.7 Booking form consent wording.** [TBD] The text next to the Privacy checkbox on the booking form (BOOK-FORM-04).
-- **9.2.8 Controlled acts.** [TBD] The list of controlled acts (RHPA s. 27(2)) and college restrictions, checked against the assistant limits in section 3.8.5.
-- **9.2.9 Cookie notice.** [TBD] Is consent asked before campaign and view counting (section 3.11)?
-
-## 9.3 Should Resolve Before MVP
-
-- **9.3.1 Email content.** Booking emails carry no reason for a visit (NTF-GEN-04).
-- **9.3.2 Breach notification.** [TBD] A breach response plan with the PHIPA timing ("at the first reasonable opportunity"); HIPAA within 60 days.
-- **9.3.3 Collected profile disclaimer.** [TBD] The text that a profile is built from public records.
-
-## 9.4 After the MVP
-
-- **9.4.1 Quebec and Bill 96.** [Phase 2] With the Quebec launch and French.
-- **9.4.2 State-level medical disclaimers.** [Phase 2] With each new region.
-- **9.4.3 Facilitator licensing.** [Phase 2] With the facilitator portal.
-- **9.4.4 PIPEDA access, correction and deletion.** [TBD] Data export and deletion exist (ACC-PRV-02, ACC-PRV-05); retention periods are open (section 8.3).
 

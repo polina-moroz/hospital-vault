@@ -1,0 +1,445 @@
+=== ## 3.0 Shared: header, footer, service pages
+- SH-HDR: Is the Global care menu item shown while Global Care is out of the MVP?
+  Until answered: the item stays and opens the current Global Care page.
+- SH-FTR: Which links make up the footer? Are the SEO cross-links fixed or managed?
+  Until answered: the footer shows sections and legal pages; the SEO link block is not shown.
+- SH-FTR: Which social networks, and their links?
+  Until answered: social icons are not shown.
+- SH-SRV: Who supplies and approves the Privacy and Terms texts?
+- SH-SRV: What choices does the cookie notice give, and when is it shown again?
+- SH-SRV: What do the error and "page not found" pages offer the visitor (links, search)?
+- SH-SRV: The design has no mockups for the "page not found" page, the cookie notice and empty states. When do they arrive?
+  Until answered: these pages are built in the new design system without mockups.
+- SH-GEO: What does the regional availability page say?
+- NFR: The project has no "project standards" page for the DF development standards (security, sign-in, public pages and SEO). Which standards and levels apply?
+=== ## 3.1 Home
+- HOME-HERO-07: The note "By chatting with us, you are agreeing with our Privacy Policy" refers to the chat. Does it stay under the search line now that the search leads to the results?
+  Until answered: as in HOME-HERO-07.
+- HOME-HERO-02: What do the results show for typed text that matches no specialty, procedure, doctor name or clinic name?
+- HOME-CAT: Which 6 categories, and which specialties in each?
+  Until answered: the block is laid out; the categories are filled in after the answer.
+- HOME-CAT: Where does a category card lead?
+  Until answered: to the search results with the category name in the first field.
+- HOME-CAT: Is "View all specialties" a page or a drop-down list?
+  Until answered: as in the design.
+- HOME-INFO: Is the Global card shown while Global Care is out of the MVP?
+  Until answered: the card stays and opens the current Global Care page.
+**To confirm with the client**
+- HOME-HERO-03: an empty search without filters is not submitted.
+- HOME-HERO-06: the city comes from the connection only; the browser is not asked.
+=== ## 3.2 Find Care
+- FC-SRCH: Is a minimum rating filter kept? The design does not show one.
+  Until answered: not shown.
+- FC-SRCH: Does the search understand symptoms ("headache", "back pain") and show the matching specialty?
+- FC-SRCH: What does the patient see when the ZIP code is not found?
+- FC-SRCH: On mobile, are the insurance and other filters collapsed under "Advanced filters"?
+  Until answered: as in the 390 px design.
+- FC-LAND: Which rule puts a doctor or clinic into the "highly rated" carousels?
+  Until answered: the selection used on the current site.
+- FC-LAND: What does a carousel show when there are no providers near the patient, or the location is unknown?
+- FC-INS-01: How many insurers count as most popular, and how is popularity decided?
+  Until answered: top 10.
+- FC-LAND: The design has no "Most popular specialties" and "Most popular procedures" blocks and no grid of all specialties, which lead to the specialty and procedure pages. Do they stay?
+  Until answered: they are not removed.
+- FC-LAND: Is a "not medical advice" disclaimer shown under the search? With which text?
+  Until answered: not shown.
+**To confirm with the client**
+- FC-SRCH-03: the city comes from the connection only; the browser is not asked.
+- FC-SRCH-05: the search opens the results page.
+- FC-SRCH-08, FC-SRCH-09: city or ZIP with "City, ZIP" suggestions; insurance picked as carrier, then plan.
+- FC-LAND-08: a guest who clicks a bookmark is taken to sign-up.
+- FC-INS-01: third-party insurer logos are shown.
+=== ## 3.3 Search results
+- SR-LIST-19: What are the texts of the message for a request without a specialty and of the AI search error?
+- SR-LIST-15: After paid profiles, do free claimed profiles come before unclaimed ones?
+  Until answered: yes.
+- SR-LIST-15, SR-LIST-11: In a specialty that leads with clinics, does a paid doctor come before a free clinic?
+- SR-LIST: Do sorting by rating and number of reviews stay next to Recommended?
+  Until answered: the sort options of the current site stay.
+- SR-LIST: New patients and date filters need data that exists only on claimed profiles. What happens to unclaimed profiles when these filters are on?
+  Until answered: unclaimed profiles drop out of the list while such a filter is on.
+- SR-LIST: Do the current filters rating and amenities stay?
+  Until answered: they stay.
+- SR-LIST-11: Does "lead with clinics" mean clinics first and doctors after them in one list, or clinics only? What do the map pins show then?
+- SR-LIST-12: Which result comes first when the search words match both a doctor's name and a clinic's name?
+- SR-LIST-13: What does a search for a location outside Texas and Ontario show?
+- SR-LIST: What does a clinic card in the results show?
+- SR-LIST: Do the tabs All Providers, Bookmarked and My Bookings stay?
+  Until answered: tabs All Providers and Bookmarked stay as today.
+- SR-LIST: What does an empty result show: nearby cities and related specialties, or a message only? With which text?
+  Until answered: "No providers found. Try adjusting your filters or searching in a different area".
+- SR-LIST: What does the page show while results load?
+- SR-LIST: What does the pin preview show?
+  Until answered: as the designer draws it.
+- SR-CARD-05: Who receives a request sent to an unclaimed profile, which has no account and no email? Does the card also show the phone number?
+- SR-CARD: What is the badge called (Approved, Approved Provider, Verified)? Is it given by plan or by approval? Does a free claimed profile show it?
+  Until answered: as in SR-CARD-11.
+- SR-CARD: Does the booking dialog open on any page, or only in the profile and the chat? The design has the dialog for mobile only.
+- SR-SEO: Does the address of a removed SEO page lead to the matching results page, or to "page not found"?
+**To confirm with the client**
+- SR-SEO-01 to SR-SEO-04: expandable texts under the results replace the separate SEO pages, which are removed.
+=== ## 3.4 For providers
+- PROV-LAND: Are the doctor testimonials real? Where do the two missing ones come from?
+  Until answered: the block is laid out with placeholder texts.
+- PROV-LAND: Which FAQ answers go on the page?
+  Until answered: the FAQ from the current site.
+- PROV-LAND: Where does the button in the testimonials block lead?
+  Until answered: to provider sign-up.
+- PROV-LAND: Is "Join as Medical Facilitator" shown while Global Care is out of the MVP?
+  Until answered: not shown.
+- PROV-PLAN: Is Growth Partner part of the MVP?
+  Until answered: shown as in PROV-PLAN-03.
+- PROV-PLAN: The address of the client's call-booking page.
+- PROV-PLAN: After the call, how does a provider get the Growth Partner plan?
+  Until answered: an admin sets the plan by hand.
+- PROV-PLAN: Which plan items work at launch (for example analytics, pay-per-lead)? An item that does not work: removed from the list?
+  Until answered: all items are listed.
+- PROV-PLAN: The plans block lists doctor profile limits (1 on Free, up to 10 on Enhanced) that do not apply at launch. Are they removed from the plan text?
+- PROV-PLAN: Does a free claimed profile show a badge? What is the paid plan badge called (Approved Provider, Verified)?
+  Until answered: badges as in SR-CARD-11.
+- PROV-PLAN: What does the provider see after a failed card payment?
+- PROV-PLAN: Where does a Free provider upgrade to Enhanced, and does the plan switch at once or at the end of the period? What happens to photos, doctor profiles and bookings on downgrade?
+- PROV-CLM: How does a provider prove a profile is theirs: SMS code, email on the clinic's domain, or a phone / email match checked by an admin?
+  Until answered: as in PROV-CLM-02.
+- PROV-CLM-03: Besides phone and email, is an existing profile matched by name and location at sign-up?
+- PROV-CLM: What exact text does the provider see after sign-up?
+  Until answered: the text of the current site.
+- PROV-CLM: Does the Enhanced payment step stay in sign-up?
+  Until answered: as in PROV-CLM-09.
+- PROV-CLM: Is the new claim and subscription model still planned?
+  Until answered: not built.
+- PROV-CLM: Is identity and licence verification in the MVP? What does the Verified badge mean without it?
+  Until answered: not built.
+**To confirm with the client**
+- PROV-PLAN-05: a Super Admin changes the prices, and the plans block shows them without a release.
+- PROV-CLM-03: duplicate lookup by phone and email at sign-up with "Is this your profile?".
+- PROV-CLM-07: an SMS claim waits for admin approval, an email claim is approved at once.
+=== ## 3.5 Doctor profile
+- DOC-PAGE: The frames show the left-column blocks in different orders, and frames 3 and 4 add a second "Education & training" block next to "Education & credentials". Which order and which blocks are final?
+  Until answered: the order and blocks of the first "Provider details" frame.
+- DOC-PAGE: The breadcrumb in the mockup shows a different name from the profile card. Is there any case where they differ (for example the name with title "MD")?
+  Until answered: as in DOC-PAGE-03.
+- DOC-PAGE: Does the notice under the profile (data from public sources, ratings from other sites, no medical advice) stay? The design shows only the footer disclaimer.
+  Until answered: the notice of the current site stays.
+- DOC-PAGE: Blocks on the current site that the design lacks (years of experience, professional memberships, awards, visit reasons, opening hours, website button, the "Hospital.com Partner" box): kept, moved or removed?
+  Until answered: awards and visit reasons stay as chips in Conditions & specialties treated on claimed profiles; the others are not shown.
+- DOC-HERO: The design shows a "..." menu on the card. What does it contain? It is hidden under a comment in the mockup.
+  Until answered: on an unclaimed profile, claim this profile and "Request edit"; on a claimed profile the menu is not shown.
+- DOC-HERO: Where do "View on map" and the number of reviews lead?
+  Until answered: "View on map" moves the page to the Location card; the number of reviews moves it to Patient reviews.
+- DOC-HERO: What does "Message" do? The site has no messaging between patients and doctors.
+  Until answered: not shown.
+- DOC-HERO: What does the check mark after the name mean (claimed, approved, paid plan, Verified)? The current site shows a "Claimed" badge and a check on the photo.
+  Until answered: as in DOC-HERO-04.
+- DOC-HERO: Where does "Book online" lead on desktop and at 1024 px, where the booking card is already on the page?
+  Until answered: it moves the page to the booking card.
+- DOC-INFO: What does About show when no rewritten description exists for the doctor?
+  Until answered: About is not shown.
+- DOC-INFO: The insurance search placeholder reads "Search by your insurance career and plan" (and "Search by your insurance" at 390 px). What is the final text?
+  Until answered: "Search by your insurance carrier and plan".
+- DOC-INFO: How many plans show before "+N more plans"?
+- DOC-INFO: Does the current note "Don't see your plan? Contact the clinic directly..." stay?
+- DOC-REV: The design shows a star distribution (5 to 1 stars) and individual reviews with a name and date. Reviews from other sites are never shown word for word. Do the individual reviews show only Hospital.com's own reviews, and do own reviews and their moderation exist at launch? Is a distribution by stars available from the other sites?
+  Until answered: no individual reviews and no distribution are shown.
+- DOC-REV: Do Hospital.com's own reviews count into the rating? After a claim, does the rating from other sites stop updating?
+- DOC-REV: Where does the report / removal link of the review summary lead?
+- DOC-BOOK: A doctor with several locations: where does the patient choose the location for the booking? The design has one Location card.
+  Until answered: the patient picks the location in the Location card before the slots are shown, as on the current site.
+- DOC-BOOK: The mockup lists "12:00 AM" and "12:30 AM" after "11:30 AM". Is noon meant ("12:00 PM")?
+  Until answered: times use the 12-hour format with AM before noon and PM from noon.
+- DOC-BOOK: What does "Request appointment" send, to whom, and what does the patient see after it? The design has no form for it.
+- DOC-BOOK: Does "Request appointment" depend on In person / Video visit, and what happens when the doctor offers only one?
+- DOC-BOOK: The mobile sheet is titled "Request appointment" but holds online booking with slots. Which title is final?
+  Until answered: "Book an appointment" for online booking, "Request appointment" for a request.
+- DOC-BOOK: Is the time zone shown next to the times, as in the chat booking ("local time")?
+- DOC-BOOK: The mockup has "Get direction"; the clinic page has "Get directions". Which text?
+  Until answered: "Get directions" on both pages.
+- DOC-ACT: Does "Report inaccurate listing" for any visitor stay in the MVP?
+- DOC-ACT: Does "Suggest an edit" for an unclaimed profile stay in the MVP?
+**To confirm with the client**
+- DOC-HERO-03: languages, accepting new patients, visit reasons, awards and care philosophy only on claimed profiles.
+- DOC-HERO-04: the check mark after the name for approved claimed profiles.
+- DOC-INFO-09: no insurance block for doctors in Canada.
+- DOC-REV-02: the label "AI summary of patient feedback from other sites".
+=== ## 3.6 Clinic
+- CLN-PAGE: The design has the clinic page for desktop only. What do 1024 and 390 px look like?
+  Until answered: one column at 390 px in the order of the doctor profile (DOC-PAGE-04), Location after the clinic card.
+- CLN-PAGE: Blocks on the current site that the design lacks (counters of providers, reviews and rating; telehealth and walk-in; payment and billing; features; specialties and procedures; awards; phone, website and email; several locations of one organisation): kept, moved or removed?
+  Until answered: phone and website stay in the right column; the others are not shown.
+- CLN-PAGE: Does the notice under the profile (data from public sources, ratings from other sites, no medical advice) stay?
+  Until answered: the notice of the current site stays.
+- CLN-HERO: The card has "Message". What does it do?
+  Until answered: not shown.
+- CLN-HERO: The design shows a "..." menu on the card. What does it contain?
+  Until answered: not shown.
+- CLN-HERO: Where do "View on map" and the number of reviews lead?
+  Until answered: "View on map" moves the page to the Location card; the number of reviews moves it to Patient reviews.
+- CLN-INFO: "Board certifications" is shown under Services for the clinic. Do clinics have board certifications, or is this a doctor block?
+  Until answered: not shown on the clinic page.
+- CLN-INFO: What decides "Primary" and "Advanced" services, and where does the "Advanced" link ("Micro Surgery") lead?
+- CLN-ACC-03: Can a doctor remove themselves from a clinic's care team? Can the clinic remove a doctor linked from the collected data?
+- CLN-ACC: Is a clinic shown on the profile of a doctor it added to its care team?
+- CLN-ACC: Does one clinic account manage several locations, or is each location a separate account?
+- CLN-ACC: Does a clinic edit its own profile, or only through an admin?
+- CLN-ACC: What does the clinic's cabinet contain besides requests and the care team?
+- CLN-INFO: How many doctors show before "Show More"? The current site shows 5 and "View all N providers" for more than 6.
+  Until answered: as on the current site.
+- CLN-INFO: Is "Accessibility & support" one text for every clinic, or written by the clinic?
+  Until answered: as in CLN-INFO-08.
+- CLN-INFO: The insurance search label reads "Check if this doctor is in your insurance network" on the clinic page, and the placeholder reads "Search by your insurance career and plan". What are the final texts?
+  Until answered: "Check if this clinic is in your insurance network", "Search by your insurance carrier and plan".
+- CLN-REV: The mockup reuses the doctor's reviews (they name a doctor), a star distribution and individual reviews. Do the individual reviews show only Hospital.com's own reviews, and do own reviews exist at launch?
+  Until answered: no individual reviews and no distribution are shown.
+- CLN-SIDE: Where do opening hours come from at launch, since data from Google Maps is phase 2? Does the "illustrative" note stay for hours the clinic entered itself?
+  Until answered: hours already on the current site; the note is shown for all hours.
+- CLN-SIDE: Is "Something incorrect? Request a change" the "Request edit" of an unclaimed clinic, and is it shown on claimed clinics?
+  Until answered: it opens "Request edit" on an unclaimed clinic and is not shown on a claimed one.
+- CLN-SIDE-05: Where do the clinic's services for the visit type list come from, and who fills them in?
+- CLN-HERO: Where does the clinic photo come from: the collected data, an upload by the clinic, or both?
+  Until answered: the clinic's initials when there is no photo.
+- CLN-SIDE-05: When a patient books a doctor of the care team from the doctor's profile, does the clinic see the booking?
+- CLN-SIDE: Do clinics have their own paid plan and price, or the same plans as doctors?
+- CLN-SIDE: Does a clinic that belongs to an organisation with several locations show the other locations?
+  Until answered: the Location card shows this clinic only.
+**To confirm with the client**
+- CLN-INFO-03, CLN-INFO-08: visit reasons and languages only on claimed clinics.
+- CLN-REV-02: the label "AI summary of patient feedback from other sites" with a report / removal link.
+- CLN-REV-04: a Google rating of a Canadian clinic is shown with its source.
+=== ## 3.7 Booking
+- BOOK-ENT: A paid doctor with working hours but no free slots in the shown days: Request appointment, or nothing?
+  Until answered: as in SR-CARD-09.
+- BOOK-ENT: What does "Message" in the doctor profile header do?
+- BOOK-REQ: Does a request carry a preferred day and time? The mobile sheet is titled "Request appointment" but shows days, times and a "Book" button; the desktop request block shows only the visit type.
+  Until answered: the request block as on desktop; the sheet follows the doctor's state (slots for online booking, the request block for a request).
+- BOOK-REQ-03: What does the patient see and get by email after a request to an unclaimed profile, where nobody accepts or declines it? Who contacts the patient? What is the text of the fine-print note?
+- BOOK-REQ: Can a guest send a request? Does the request form of a doctor have the lists of a paid clinic (CLN-SIDE-05)?
+- BOOK-SLOT-05: How does the patient get the link to a video visit?
+- BOOK-SLOT: How many days does the range show, and how far ahead can a patient book?
+  Until answered: the booking horizon of the current site.
+- BOOK-FORM: Is the Privacy Policy agreement the short wording "I agree to the collection, use and sharing of my information as described above and in the Privacy Policy.", or the longer one that also describes the platform as a transmission intermediary?
+  Until answered: the short wording.
+- BOOK-FORM: The design does not show the contact form for a guest booking in the chat. Where does the guest enter contact details and the code in the chat?
+- BOOK-GST: Is the guest's phone number verified as well as the email?
+  Until answered: email only.
+- BOOK-GST: How long is the code valid, and after how many wrong entries does it stop working?
+  Until answered: validity as on the current site.
+- BOOK-CNF: Does the patient get booking messages by SMS as well as email?
+  Until answered: as in README.
+- BOOK-CNF: What does the chat confirmation card show for a Pending booking?
+- BOOK-CNL: What is the default cancellation window?
+  Until answered: 24 hours.
+- BOOK-CNL-02: Is the cancellation window one value for the platform, or set by each provider in the cabinet?
+- BOOK-CNL-09: How close to the start can a provider cancel or reschedule?
+  Until answered: 24 hours.
+- BOOK-CNF: Do booking emails get the new design? The design has no emails.
+- BOOK-REL: When a deleted patient's bookings are cancelled, does the provider get the cancellation email?
+**To confirm with the client**
+- BOOK-ENT-05: a doctor cannot turn off both booking and requests.
+- BOOK-CNL-02: one cancellation window for the whole platform, changed by a Super Admin.
+- BOOK-CNF-03: booking from a chat card is completed inside the chat.
+=== ## 3.8 AI chat
+- CHAT-ENT: What is the acceptance text? Is it one checkbox for both documents, two checkboxes, or an "I Agree" button?
+- CHAT-ENT: How long is an acceptance record kept?
+- CHAT-GST: How many messages does a guest get per session: 5 or 10?
+  Until answered: 5.
+- CHAT-GST: How long without activity ends a guest session?
+  Until answered: 3 hours.
+- CHAT-GST: How many new guest sessions can one visitor start, and in what period?
+- CHAT-LAY-10: How is the panel closed, and is the conversation kept when "Search with AI" opens it again?
+  Until answered: the conversation is kept for the session.
+- CHAT-LAY: Does the avatar menu list recent chats that open the chat page?
+- CHAT-HIST: When the person asks again in the same chat, how are earlier doctor suggestions shown, and to which message does each block belong?
+- CHAT-LAY: What does each start card do when clicked?
+- CHAT-LAY: How many tutorial hints are there and what do they say? The design hint mentions care journeys, which are phase 2.
+  Until answered: one hint, without care journeys.
+- CHAT-LAY: The design has no screens for the acceptance, the guest limit reached and the emergency answer. Who designs them?
+  Until answered: built in the new design system without mockups.
+- CHAT-LAY: What does "+" in the input do?
+  Until answered: not shown.
+- CHAT-LAY: Is voice input in the chat?
+  Until answered: as in HOME-HERO-08.
+- CHAT-LAY: What is the final wording of the disclaimer above the input?
+  Until answered: as in CHAT-LAY-02.
+- CHAT-LAY: Do the static shortcuts "Recommend a provider" and "Recommend a facilitator" stay next to the input? The design does not show them.
+  Until answered: not shown.
+- CHAT-ANS: What does the share control share, and with whom? Is it in the new design?
+- CHAT-ANS-03: Are beauty and personal care without a medical provider (hair, nails, skincare at home) and alternative therapies (massage, acupuncture, chiropractic) in scope?
+  Until answered: the assistant answers them only as far as a provider on Hospital.com offers that care.
+- CHAT-ANS-08: Who provides the text about Hospital.com the assistant answers from (what the service is, how booking, plans and claiming work), and is it ready for launch?
+  Until answered: the assistant says it does not have that information and points to the site pages.
+- CHAT-PRV: Does "View all providers →" open the search results? A rule of the current site says the chat never sends the person to the directory.
+- CHAT-PRV: What does the chat suggest when no doctor is found in the launch region? Does it suggest doctors in other states?
+  Until answered: it says no doctor was found nearby and offers video visits as in CHAT-PRV-12.
+- CHAT-PRV-12: Which video-visit doctors does a person with an unknown location get?
+- CHAT-PRV: Besides a clinic the person names, does the chat suggest clinics as well as doctors?
+- CHAT-PRV: Does the chat search in a place named in the message ("a dermatologist in Austin") instead of the detected location?
+- CHAT-PRV: When the person asks for treatment abroad, does the chat say anything about Global Care while it is out of the MVP?
+  Until answered: no facilitator offer and no international clinics.
+- CHAT-BOOK: A doctor with several locations: where does the person choose the location in the chat?
+  Until answered: before "Choose your appointment", as in BOOK-ENT-03.
+- CHAT-BOOK: What does the booking step show for a doctor with an appointment request?
+- CHAT-BOOK: The design shows several variants of booking in the chat. Which one is final?
+- CHAT-HIST-03: Is storing Canadian users' chats in Canada required for the launch in Ontario? All data is stored in the US today; meeting the rule needs a separate Canadian setup.
+- CHAT-HIST: How long are a signed-in patient's chats kept?
+- CHAT-HIST: Is the chat history consent asked at sign-up, at the first chat, or both?
+  Until answered: as on the current site.
+- CHAT-SAFE-10, CHAT-SAFE-12: What is the wording of the general information note and of each refusal? The team drafts it from the client's lawyer's sample; the client's lawyer reviews it and checks the limits against the RHPA controlled acts.
+- CHAT-SAFE: May the assistant mention general drug interactions ("alcohol can interact with opioid painkillers"), or none at all?
+  Until answered: none.
+- CHAT-SAFE-11: Where is the request not to share identifying details shown? When a message contains such a detail, does the assistant decline to process it and ask to resend without it, or answer with a reminder?
+  Until answered: answers with a reminder.
+- CHAT-EMG-01: May the emergency answer say what the symptom may indicate ("it may be a heart attack"), or is that a diagnosis under the RHPA? Question for the client's lawyer.
+  Until answered: no condition is named.
+- CHAT-PRV-01: Are the heading texts "Providers near you" and "Providers with video visits" final?
+- CHAT-EMG-05: Which crisis line does the answer name, in the US and in Canada?
+- CHAT-NFR-04: Who runs the adversarial set, how often, and is it automated? Who sets the pass and fail criteria? Does the client get a way to change the assistant's instructions for testing without a release?
+- Phase 2: Is the client fine with a compliance record of each answer (the case, the refusal used, identifying details found) and flagging of risky messages coming in phase 2?
+**To confirm with the client**
+- CHAT-ENT-05: a guest chats without chat history consent.
+- CHAT-GST-07: a guest has one chat per guest session; "New chat" shows the sign-up invitation.
+- CHAT-LAY-02: disclaimer text from the design.
+=== ## 3.9 Sign-in
+- AUTH-LOGIN, AUTH-REG: Which DF development standards and levels apply to sign-in, attempt limits and sessions? The project has no standards page yet.
+- AUTH-LOGIN: Which texts show the log in errors (wrong email or password, locked account, failed Google or Apple sign-in)? The design has no error states.
+  Until answered: the texts of the current site.
+- AUTH-REG: The "Last name" field shows the placeholder "Your first name". What is the right placeholder?
+  Until answered: "Your last name".
+- AUTH-REG-08: The design has a "User" | "Provider" switch and no clinic option. How is the clinic chosen: a third option, or doctor or clinic after "Provider"?
+- AUTH-REG: Does provider sign-up offer "Continue with Google" and "Continue with Apple", or email only?
+  Until answered: provider sign-up keeps the form of the current site.
+- AUTH-REG: The current site asks a new patient to allow chat history storage at sign-up. The design has no such choice. Does it stay, and where?
+  Until answered: the choice stays on the form, off by default.
+- AUTH-REG: Is a "Terms of Service" agreement required at sign-up, or are the links enough?
+- AUTH-REG: What does the user see after "Create account": a "check your email" screen? The design has none.
+  Until answered: the message of the current site.
+- AUTH-SOC: Is Apple sign-in part of the MVP?
+  Until answered: Apple stays, as in the design.
+- AUTH-PWD: Which password rules apply: "Use at least 12 characters, including letters and numbers." (account settings design), or at least 8 characters with an uppercase letter, a lowercase letter, a digit and a special character (current site)?
+  Until answered: the rules of the current site.
+- AUTH-RST: The first screen promises a link ("we'll send you a link", "Send Reset Link", "Send new link?") but the second asks for a 6-digit code. Which texts are right?
+  Until answered: the flow uses a code; the texts stay as in the design.
+- AUTH-RST: For an email without an account, does the reset say so, or show "Check your email" as for any address?
+  Until answered: as on the current site, the reset says the email is incorrect.
+- AUTH-RST: What does "Try another method" offer?
+  Until answered: the link is not shown.
+- AUTH-RST: The design has no screen to set the new password, and no success or error screens. When do they arrive?
+  Until answered: these screens are built in the new design system without mockups.
+- AUTH-RST: How long is a reset code valid?
+- AUTH-RST: After how many wrong code entries does the code stop working? Is there a wait before "Resend code" works again?
+- AUTH-LOCK: How does the owner get in while someone else is locking the account: by a password reset, after the wait, or another way?
+- AUTH-SES: How long does a session last without activity, and in total?
+- AUTH-SES: Does the single active session rule stay, given that a patient may use a phone and a computer?
+  Until answered: as in AUTH-SES-01.
+**To confirm with the client**
+- AUTH-REG-02: the User / Provider choice replaces the role selection step.
+- AUTH-RST-05: after a correct code the user sets a new password before being signed in.
+- AUTH-SES-01: one active session per account.
+=== ## 3.10 Patient account
+- ACC-SET: The design has tablet and mobile frames only for "Personal details". Do the other tabs and the photo dialogs follow the same layout?
+  Until answered: they follow the mobile layout of "Personal details".
+- ACC-PER: What is "Location": a field the patient edits and the site keeps, or the location found for the session, shown only?
+  Until answered: the field is not shown.
+- ACC-PER: The current site keeps date of birth and phone in the profile. The design has neither. Do they stay?
+  Until answered: they stay below "Email address".
+- ACC-PER: Does the email change have its own button and step, as on the current site, or is it edited in the field?
+  Until answered: as on the current site.
+- ACC-PHO: Is WebP still accepted, as on the current site?
+  Until answered: JPG and PNG only, as in ACC-PHO-02.
+- ACC-PHO: Can the patient remove the photo?
+- ACC-SEC: What does "manage account access" cover beyond the password: a list of signed-in devices, log out everywhere, Google and Apple links?
+  Until answered: the password only.
+- ACC-SEC: What does a patient who signed up with Google or Apple and has no password see in this tab?
+- ACC-NTF: Which emails are "Email updates" and which are "Health insights"? Who writes "Health insights", and is it in the MVP?
+  Until answered: "Health insights" is shown and nothing is sent under it.
+- ACC-NTF: Are booking emails and SMS covered by these switches, or always sent?
+  Until answered: always sent.
+- ACC-NTF: "Browser notifications" are phase 2. Does the switch come back with them?
+- ACC-PRV: What does the export contain, in which format, how does it reach the patient and how fast?
+- ACC-PRV: What does "Manage history" open: a list inside the dialog, or the chat page? Can the patient delete all chats at once?
+- ACC-PRV: The "Privacy & data" tab shows "Cancel" and "Save changes" though it has nothing to save. Are they shown?
+  Until answered: not shown on this tab.
+- ACC-PRV: How long are the deleted patient's appointments and other records kept? What does the confirmation say?
+- ACC-BKM: What is the address of the Saved page? Does the "Bookmarked" tab on the search results stay?
+  Until answered: the tab stays as in SR-LIST.
+- ACC-BKM: What does the Saved page show with nothing saved? The design has no empty state.
+- ACC-BKM: Which sort options are there besides "Recent"?
+  Until answered: "Recent" only.
+- ACC-BKM: What does "Book Appointment" do for a saved doctor who has no booking?
+  Until answered: as on the search results card (SR-CARD-05).
+- ACC-BKM: Is the Saved page on mobile? The design has desktop only.
+  Until answered: the list without the map on mobile.
+- ACC-APT: The design has only the menu item. Which design does the Appointments list take, and what does an appointment show?
+  Until answered: the list of the current site in the new design system.
+- ACC-APT: Cancellation from the Appointments list follows BOOK-CNL-01..03. Does the list show the cancel action after the online cancellation window has passed?
+- ACC-APT: Can the patient open an appointment's details or rebook from the list?
+**To confirm with the client**
+- ACC-SET-01: account settings open as a dialog over the current page, not a separate page.
+- ACC-PER-02: no language field; the site is English only (mvp-scope).
+- ACC-NTF-03: security emails are sent whatever the switches say.
+- ACC-NTF-04: the "Browser notifications" switch is not shown in the MVP.
+- ACC-PRV-05: on account deletion, appointments stay for the provider as "Deleted User".
+=== ## 3.11 Analytics
+- ANL-EVT-05: Are unique views needed, and for how long does a guest count as the same visitor?
+  Until answered: total and unique views; one week.
+- ANL-CALL-02: Is a call that went to voicemail a separate status?
+  Until answered: not separate.
+- ANL-CALL-01: Do providers in Ontario get Canadian tracking numbers?
+- ANL-EVT: Does recording guests need a cookie consent banner?
+**To confirm with the client**
+- ANL-CALL-01: a tracking number for every provider on a paid plan.
+=== ## 3.12 Provider cabinet
+- PCAB-SCH: Do doctors need breaks, days off or vacations in the schedule?
+  Until answered: not available.
+- PCAB-SCH-04: The cancellation window is set by each doctor here, while BOOK-CNL-02 has one platform value. Which stays?
+  Until answered: set by each doctor.
+- PCAB-APT-04: How close to the start a doctor can cancel or reschedule is open in 07-booking.
+- PCAB-APT: Is a declined request shown to the patient as Cancelled, or as a separate status Declined?
+  Until answered: Cancelled.
+- PCAB-ACC-02: Which profile fields does the doctor edit in the cabinet besides personal details (conditions treated, visit reasons, education, memberships, awards, languages, gender, insurances)?
+  Until answered: personal details only; the other fields are phase 2.
+- PCAB-OVR: Does Overview show profile views and AI chat impressions from 11-analytics?
+- PCAB-TAB: Is the cabinet redesigned, or does it keep its layout with new styles only?
+  Until answered: layout kept, new styles.
+**To confirm with the client**
+- PCAB-TAB-01, PCAB-APT-05: a doctor on Free receives and answers requests in the cabinet.
+- PCAB-SCH-04: each doctor sets the cancellation window, 0 to 168 hours, default 24.
+=== ## 3.13 Clinic cabinet
+- CCAB-REQ-02: Does the clinic set the date and time of the visit when it accepts a request, or only confirm it?
+  Until answered: only confirm; the clinic agrees the time with the patient by phone or email.
+- CCAB-REQ-04: Is the preferred provider notified about a request to the clinic?
+  Until answered: not notified.
+- CCAB-TEAM: Can the clinic remove a doctor, and can a doctor leave a care team? (06-clinic)
+- CCAB-TAB: Does one clinic account manage several locations? (06-clinic)
+- CCAB-TAB: Do clinics have their own paid plan, and does the cabinet show a subscription? (06-clinic)
+  Until answered: no subscription in the clinic cabinet.
+- CCAB-ACC: Does a clinic have several users (staff) in one account?
+  Until answered: one user.
+**To confirm with the client**
+- CCAB-ACC-02: clinic profile changes are reviewed by the admin field by field, as for doctors.
+- CCAB-REQ-04: a request to a clinic stays with the clinic.
+=== ## 3.14 Admin panel
+- ADM-REM: Where do "Request edit" messages from unclaimed profiles (DOC-ACT-02) appear in the panel?
+- ADM-APP: Does the admin get an email about a new provider application, as for facilitators?
+  Until answered: no email; the queue only.
+- ADM-CLN-01: Does the doctor get an email when the clinic they entered is approved?
+  Until answered: no email.
+- ADM-ROLE-04: After how long idle is a team member signed out of the panel?
+- ADM-SET: Is the cancellation window a platform setting or a doctor's setting (PCAB-SCH-04)?
+- ADM-USR-03: Does deleting a user in the panel remove the personal data as a patient's own deletion does (ACC-PRV-05)?
+**To confirm with the client**
+- ADM-ROLE-02: Managers do not see money and cannot change roles or plans.
+=== ## 3.15 Notifications
+- NTF-GEN-01: Are booking messages also sent by text message? (07-booking)
+  Until answered: email only.
+- NTF-LIST: Does a provider get a message when the subscription is cancelled by the provider?
+  Until answered: no message.
+- NTF-LIST: Does a provider get a receipt that the application was submitted?
+  Until answered: the screen only (PROV-CLM-01).
+- NTF-GEN: When a message cannot be sent, is it sent again?
+=== ## 3.16 Directory data
+- DATA-SRC-01: Who reviews the records set aside, and where in the admin panel?
+- DATA-SRC-01: Is a collected clinic in Texas checked against the CMS registry too, and on which fields?
+- DATA-UPD: How often is the data refreshed?
+  Until answered: by hand, when the team decides.
+- DATA-PRF-04: Which date is "last checked": the last refresh of the source or the registry check?
+- DATA-MRG-01: When a patient or owner reports the same doctor twice, how is it merged by hand?

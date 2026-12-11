@@ -10,3 +10,5 @@ Google Doc: https://docs.google.com/document/d/1dAT9i8s5YOmXfNCphIcuPbk4SFXOG994
 Rebuild: `bash .claude/hooks/kit-python.sh "<this folder>/build.py" <hospital_ba>/live/pages "<this folder>/srs-v2.4-source.md" "<this folder>/intro.md" (tail.md is read from the same folder) <out.md>`, then upload the result to the same Doc.
 
 Header and footer of v2.4 (Confidential, page numbers) are lost after the upload.
+
+Open questions of section 3 are filtered by [decisions.py](decisions.py) against [oq.txt](oq.txt) (the question list of the pages as of 2026-12-11): K kept, D dropped, R turned into a statement under "Details". When the pages' open questions change, regenerate oq.txt and update decisions.py. "To confirm with the client" blocks are not carried into the SRS. Title, page breaks before top sections and the header are set in the Doc after each upload.

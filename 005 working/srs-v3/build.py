@@ -4,6 +4,43 @@ link = re.compile(r'\[([^\]]+)\]\((?!https?:)[^)]*\)')
 def clean(s):
     s = link.sub(r'\1', s)
     return s.replace('`', '')
+
+def filter_questions(text, dec_path, oq_path):
+    ns = {}; exec(open(dec_path).read(), ns); dec = ns['D']
+    oq = open(oq_path, encoding='utf-8').read().split('\n')
+    order = []; inconf = False
+    for i, l in enumerate(oq, 1):
+        if l.startswith('==='): inconf = False
+        elif l.startswith('**To confirm'): inconf = True
+        elif l.startswith('- ') and not inconf: order.append((l, dec[i]))
+    out = []; lines = text.split('\n'); i = 0; k = 0
+    while i < len(lines):
+        m = re.match(r'### (3\.\d+)\.(\d+) Open questions$', lines[i])
+        if not m:
+            out.append(lines[i]); i += 1; continue
+        i += 1; blk = []
+        while i < len(lines) and not lines[i].startswith('#'):
+            blk.append(lines[i]); i += 1
+        rules, keep, inconf, cur = [], [], False, None
+        for l in blk:
+            if l.startswith('**To confirm'): inconf = True; continue
+            if inconf or not l.strip(): continue
+            if l.startswith('- '):
+                q, (act, st) = order[k]; k += 1
+                assert q == l, (q, l)
+                cur = act
+                if act == 'R': rules.append('- ' + st)
+                elif act == 'K': keep.append(l)
+            elif cur == 'K':
+                keep.append(l)
+        n = int(m.group(2))
+        if rules:
+            out += [f'### {m.group(1)}.{n} Details', ''] + rules + ['']; n += 1
+        if keep:
+            out += [f'### {m.group(1)}.{n} Open questions', ''] + keep + ['']
+    assert k == len(order), (k, len(order))
+    return '\n'.join(out)
+
 files = sorted(f for f in glob.glob(os.path.join(pages_dir, '[0-9][0-9]-*.md')))
 defs, seen = [], set()
 body = []
@@ -51,6 +88,8 @@ for f in files:
             body.append(t)
         i += 1
 text = '\n'.join(body)
+text = filter_questions(text, os.path.join(os.path.dirname(intro_md), 'decisions.py'), os.path.join(os.path.dirname(intro_md), 'oq.txt'))
+text = text.replace('**PROV-PLAN-03.** ', '**PROV-PLAN-03.** [Phase 2] ', 1)
 oq_ids = set(re.findall(r'^- ([A-Z]+-[A-Z]+-\d+)\b', text, re.M))
 for rid in oq_ids:
     text = text.replace(f'**{rid}.** ', f'**{rid}.** [TBD] ', 1)

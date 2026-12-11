@@ -6,8 +6,9 @@ Version 3.0 (draft)
 
 December 2026
 
-| Updated Haiku to Sonnet, Emergency Bot flow Update, Multiple branches (locations) in Providers card | V 2.3 | 12/Apr/26 |
+| Change | Version | Date |
 | --- | --- | --- |
+| Updated Haiku to Sonnet, Emergency Bot flow Update, Multiple branches (locations) in Providers card | V 2.3 | 12/Apr/26 |
 | Booking Cancellation, Tiers | V 2.4 | 2 June |
 | MVP scope, new design, clinics, cabinets, admin, notifications, directory data, analytics | V 3.0 draft | 11 Dec 2026 |
 
@@ -32,8 +33,6 @@ Phase 2: facilitator portal; Global Care clinic profiles and AI chat; Care Journ
 
 Not decided:
 
-- What data is kept about patients, and for how long?
-- Is Growth Partner in the MVP?
 - Global Care business model: through facilitators, directly with clinics, or both?
 - What does a search for a location outside Texas and Ontario show, and what location is prefilled for a visitor outside them?
 - Do clinics have their own paid plan and price?
