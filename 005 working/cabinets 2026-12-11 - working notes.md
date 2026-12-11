@@ -34,3 +34,23 @@ Source: as-built read of the frontend and backend, branch stage, for pages 12-pr
 - Where the code matches the business logic, the page describes the code: tabs, profile review, locations, schedule, statuses, billing.
 - The doctor and the clinic have separate cabinets; the clinic receives requests only, with an optional preferred provider; a request only changes status.
 - Pay-per-lead and lead invoices are left to phase 2 (feature list 11.6).
+
+## Admin, notifications, directory data (pages 14, 15, 16)
+
+As built, for development:
+- Admin is Django admin (Unfold) with roles super_admin ("Admin") and manager; super-admin-only models: plans, subscriptions, cards, billing addresses, invoices, invoice lines, chat access logs.
+- Config variables table in the admin has no consumer; the guest chat limit and the legal texts are not admin settings today (ADM-SET-01 is a change).
+- Clinic approval is a checkbox only, no action, no email.
+- Requests to unclaimed profiles cannot be sent today, so they are not leads (ADM-LEAD-03 is new).
+- Provider applications send no admin email; facilitator applications do.
+- Admin user delete is a hard delete; self deletion anonymises.
+- Removal requests: provider self deletion and an anonymous removal form for scraped profiles exist; requirements route unclaimed-profile requests through "Request edit" (DOC-ACT-02).
+- Emails with broken links: /dashboard, /dashboard/leads, /settings/payment/ (blocked for providers), /success/{code}. NTF-GEN-02 covers it.
+- No outbound SMS except the claim code; no notification bell.
+- Email sending has one worker and no retries; a failed email is lost.
+- No NPPES or CMS matching exists; NPI is only used to merge duplicates. DATA-SRC-01 is a change.
+- No rule hides collected Canadian doctors; DATA-SRC-02 is a change.
+- Public search lists unapproved and scraped providers.
+- Merged profile keeps the longest "about", which can be the scraped third-party text; requirement says AI summary only (DATA-PRF-02).
+- Merged rating takes the highest-priority source, not an average (mvp-scope says average).
+- Scrapers run by hand, last runs May to October 2026; refresh adds and updates, never deletes; claimed profiles are protected.
