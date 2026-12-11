@@ -77,7 +77,7 @@ When it does not answer: the provider sees "Payment processing temporarily unava
 
 A doctor connects a calendar; confirmed appointments are added to it and cancelled ones removed (section 3.12.6). The event holds the date, time and patient name, never the reason for the visit.
 
-[TBD] Is the calendar connection in the MVP, or does online booking use only the built-in schedule?
+[TBD] Does a video visit get a Google Meet link created in the doctor's Google calendar (BOOK-SLOT-05)?
 
 When it does not answer: booking keeps working (BOOK-REL-03).
 
@@ -99,7 +99,7 @@ Sends every message in section 3.15. Messages carry no reason for a visit and no
 - **SC-02:** English only. Launch regions: Texas and Ontario. Quebec visitors see the coverage page (section 3.0.4).
 - **SC-03:** The city is detected from the connection; the browser is not asked for the location.
 - **SC-04:** Messages to users are emails; the only text message is the claim code. [TBD] Booking text messages.
-- **SC-05:** Calendars: Google and Microsoft only. [TBD] In the MVP.
+- **SC-05:** Calendars: Google and Microsoft only.
 - **SC-06:** [Phase 2] Facilitators. At launch Global Care inquiries go to the admin and by email to Hospital.com.
 - **SC-07:** No new data collection in phase 1; the directory uses the data already collected (section 3.16). Texts from other sites are rewritten by AI, never copied.
 - **SC-08:** Health data (chats, symptoms, what the assistant remembered) is kept apart from profile data, with consent, role-based access and recorded access (section 8.2).
@@ -178,7 +178,7 @@ Chats, symptom descriptions and what the AI assistant remembered are kept apart 
 - **Anthropic:** message text for the answer. Covered by a BAA; not used for training.
 - **Twilio:** the profile phone for the claim code; provider phone numbers, tracking numbers and call records.
 - **Stripe:** card and billing address of the provider.
-- **Google and Microsoft calendars:** appointment date, time and patient name. [TBD] In the MVP.
+- **Google and Microsoft calendars:** appointment date, time and patient name.
 - **Google Maps:** coordinates only.
 - **Email service:** recipient address and message text without visit reasons.
 - **Facilitators:** [Phase 2] Global Care inquiry data only.
