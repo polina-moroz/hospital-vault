@@ -4,8 +4,9 @@ Google Doc: https://docs.google.com/document/d/1dAT9i8s5YOmXfNCphIcuPbk4SFXOG994
 
 - Sections 1-2: [intro.md](intro.md), written by hand.
 - Section 3: generated from hospital_ba live/pages 00-16 by [build.py](build.py): status and WBS tags dropped, internal links turned into plain text, page definitions collected into 1.3.
-- Sections 4-6, 8, 9 and Appendix A: carried over from [srs-v2.4-source.md](srs-v2.4-source.md); section 7 (user stories) dropped, the stories live in section 3.
+- Sections 4-9: [tail.md](tail.md), rewritten by hand; [TBD] and [Phase 2] marks. Appendix A from [srs-v2.4-source.md](srs-v2.4-source.md).
+- Section 3 rules whose exact ID has an open question get a [TBD] mark.
 
-Rebuild: `bash .claude/hooks/kit-python.sh "<this folder>/build.py" <hospital_ba>/live/pages "<this folder>/srs-v2.4-source.md" "<this folder>/intro.md" <out.md>`, then upload the result to the same Doc.
+Rebuild: `bash .claude/hooks/kit-python.sh "<this folder>/build.py" <hospital_ba>/live/pages "<this folder>/srs-v2.4-source.md" "<this folder>/intro.md" (tail.md is read from the same folder) <out.md>`, then upload the result to the same Doc.
 
-Not rewritten yet: 4 NFR, 5 external interfaces, 6 constraints, 8 data, 9 legal. Header and footer of v2.4 (Confidential, page numbers) are lost after the upload.
+Header and footer of v2.4 (Confidential, page numbers) are lost after the upload.

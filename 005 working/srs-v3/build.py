@@ -51,12 +51,16 @@ for f in files:
             body.append(t)
         i += 1
 text = '\n'.join(body)
+oq_ids = set(re.findall(r'^- ([A-Z]+-[A-Z]+-\d+)\b', text, re.M))
+for rid in oq_ids:
+    text = text.replace(f'**{rid}.** ', f'**{rid}.** [TBD] ', 1)
+print(len(oq_ids), 'rules tagged TBD')
 text = re.sub(r'\n{3,}', '\n\n', text)
 old = open(old_md, encoding='utf-8').read()
 start = old.index('# 4. Non-Functional Requirements')
 s7 = old.index('# 7. User Stories and Acceptance Criteria'); s8 = old.index('# 8. Data Requirements')
-tail = old[start:s7] + old[s8:]
-tail = tail.replace('### Version 2.4 (June 2026)', '### Version 3.0 (December 2026)\n\nSections 1 to 3 rebuilt from the agreed MVP requirements; user stories moved into section 3. Sections 4 to 6, 8 and 9 carried over from version 2.4.\n\n### Version 2.4 (June 2026)', 1)
+tail = open(os.path.join(os.path.dirname(intro_md),'tail.md'),encoding='utf-8').read() + old[old.index('# Appendix A'):]
+tail = tail.replace('### Version 2.4 (June 2026)', '### Version 3.0 (December 2026)\n\nSections 1 to 3 rebuilt from the agreed MVP requirements; user stories moved into section 3. Sections 4 to 9 rewritten to the MVP scope.\n\n### Version 2.4 (June 2026)', 1)
 intro = open(intro_md, encoding='utf-8').read().replace('{{DEFINITIONS}}', '\n'.join(defs))
 open(out, 'w', encoding='utf-8').write(intro + '\n# 3. Functional Requirements\n\n' + text.strip() + '\n\n' + tail)
 print(len(defs), 'defs;', len(open(out).read()), 'chars')
