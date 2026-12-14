@@ -1,123 +1,123 @@
-#,Feature,Key logic,Phase
-1,Directory data,,
-1.1,US doctors and clinics,"Texas at launch. No new scraping. Data already collected (ZocDoc, Healthgrades and others) is cleaned and matched to public registries (NPPES, CMS, HRSA); only matched profiles are shown.",Phase 1
-1.2,Canada clinics,"Ontario at launch. Clinics only: no new scraping, clinics already collected (RateMDs, Yelp, Google Maps) are cleaned and checked against public lists where they exist. Collected Canadian doctors are not shown; Canadian doctors can sign up themselves.",Phase 1
-1.3,Data cleaning,Duplicates and wrong records removed. A doctor found on other sites but not in the registries is not shown and goes to Hospital.com for review; a registry entry not found elsewhere is not added at launch.,Phase 1
-1.4,Doctor and clinic links,"US: CMS records of where the doctor practices now. Canada: clinics only, no collected doctors.",Phase 1
-1.5,Contact data,"Phone and website from the data already collected (US phone: ZocDoc, then Google Maps, then Healthgrades). A doctor at a clinic shows the clinic's website. Email and missing fields: added by the provider after claiming.",Phase 1
-1.6,Profile content rules,"Texts from other sites rewritten, never copied. Slots, languages, new patients, awards, visit reasons only on claimed profiles. No photos: a placeholder is shown until the provider adds a photo after claiming. Each profile shows when its data was last checked.",Phase 1
-1.7,Fuller data per the data spec,"Provincial registers, clinic categories and Google Maps data from the data spec, where the launch data is thin.",Phase 2
-1.8,More scraping after launch,"ZocDoc, Healthgrades and other sites, if the matched data leaves too few providers in a city or specialty; data for other states and provinces when the launch region grows.",Phase 2
-2,Whole site,,
-2.1,New design,"Every page matches the approved Figma: desktop, tablet, mobile.",Phase 1
-2.2,Header and account menu,Header by role; Search with AI opens the AI panel on any page; My appointments in the account menu.,Phase 1
-2.3,Footer and footer pages,Footer links and social links; page texts provided by Hospital.com and edited in the admin.,Phase 1
-2.4,Legal and service pages,"Privacy Policy and Terms (edited in the admin), cookie banner, 404 and error pages, empty states.",Phase 1
-2.5,Markets and language,Launch in Ontario and Texas. English only.,Phase 1
-2.6,Notification bell and browser notifications,Notifications inside the site and in the browser.,Phase 2
-2.7,Other regions and languages,The rest of the US and Canada after Texas and Ontario; French with Quebec providers; Spanish.,Phase 2
-3,Home page,,
-3.1,Hero search,"Same search as on Find Care: one line for specialty, procedure, doctor name or clinic name, plus location and insurance filters. No specialty filter. Opens search results, not the AI chat.",Phase 1
-3.2,Location,"City detected from the connection, the browser is not asked; ""All locations"" when unknown. City level only.",Phase 1
-3.3,Specialty categories,"6 fixed categories and ""View all specialties"".",Phase 1
-3.4,Other home sections,"How it works, AI Navigator, Local and Global care, For providers. Design only.",Phase 1
-3.5,Search suggestions,"Specialties, procedures, doctor and clinic names while typing.",Phase 2
-3.6,Voice input,Microphone in the search line and the AI panel.,Phase 2
-3.7,Categories by popularity,Home categories ordered by what patients search most.,Phase 2
-4,Find Care and search results,,
-4.1,Find Care search form,"Same search as on Home: specialty, procedure, doctor name or clinic name; location (city or ZIP); insurance (carrier, then plan). No specialty filter, no AI switch.",Phase 1
-4.2,Classic search and Search with AI,"On the search results page only: a switch, off by default. Off: classic search by the typed keywords; on: AI search takes a plain description.",Phase 1
-4.3,Find Care landing blocks,"Highly rated doctors and clinics nearby; insurers block (logos from Hospital.com); ""Explore primary care"" opens results filtered to primary care.",Phase 1
-4.4,Search results,"Providers in the chosen city (by default the city detected from the connection); no radius, no distance. List, map, filters (any day, new patients, video visits), Recommended sort. One pin for several providers at one address.",Phase 1
-4.5,Search by name,"A doctor's name or a clinic's name finds that profile, in the search and in the AI chat.",Phase 1
-4.6,Result order,"Doctors first; clinics first for clinic-based care (med spa, dental, physio, optometry).",Phase 1
-4.7,Insurance filter,US locations only.,Phase 1
-4.8,Video visits,A visit type chosen when booking; no video call on the site.,Phase 1
-4.9,Saved doctors and clinics,Bookmark on cards and profiles; a guest is sent to sign-up. Saved page in the account with Doctors and Clinics tabs. Clinics: if time allows.,Phase 1
-4.10,SEO text under results,"The existing SEO content by city and specialty, in the new design; hidden where there is no text.",Phase 1
-4.11,Insurance SEO pages and footer cross-links,Pages by insurance; about 28 footer links.,Phase 2
-4.12,Related specialties on empty results,Suggest related specialties when nothing is found.,Phase 2
-4.13,Ranking formula,"Weighted order by match, rating and plan.",Phase 2
-5,Doctor profile,,
-5.1,Doctor page in the new design,"Card, About, education and credentials, conditions, insurance, location.",Phase 1
-5.2,Actions by plan,"Unclaimed and free: Request an appointment. Paid: the doctor sets online booking, requests only, or off. ""Show number"" opens a pop-up; a doctor listed at a clinic shows the clinic's phone unless they have their own.",Phase 1
-5.3,Requests on unclaimed profiles,Go to the Hospital.com admin as leads; fine print for the patient.,Phase 1
-5.4,Request edit,Replaces Request removal; edits and removals are handled by the admin. Claim: see Sign-up.,Phase 1
-5.5,Rating and reviews,"US: average of ZocDoc, Healthgrades and WebMD reviews; Canada: from the data already collected; plus reviews left on Hospital.com. Review texts from other sites only as a labelled AI summary.",Phase 1
-5.6,Patient reviews,"After a completed visit (online booking, or a request the doctor or clinic accepted) the patient rates the doctor or clinic and writes a review in My appointments. Reviews are published at once and count in the profile rating; a reported review notifies the admin. No placeholder reviews.",Phase 1
-6,Clinics,,
-6.1,Clinic page in the new design,"Card, About, services, location, opening hours.",Phase 1
-6.2,Clinic account and portal,Sign-up as a clinic; own requests; a simple portal at launch.,Phase 1
-6.3,Doctors on the clinic page,"The clinic page lists its doctors; each opens the doctor's profile. Any claimed clinic links doctors for free, with no limit, without their confirmation. Doctors collected with a clinic stay shown after the clinic claims its profile.",Phase 1
-6.4,Clinic request form,"Every clinic, no online booking; the request goes to the clinic. When the clinic has doctors, the patient picks a preferred provider or ""any""; the clinic decides. Same for unclaimed clinics with linked doctors.",Phase 1
-6.5,Several locations,A doctor or clinic with several locations: the patient picks the location in the request form.,Phase 1
-6.6,Accept or decline a link,A claimed doctor confirms or removes a link a clinic made to them. A claimed clinic confirms or removes a link a doctor made to it. Open: is a link shown before it is confirmed?,To decide
-6.7,Doctor links their clinics,A claimed doctor adds every clinic or hospital they work at to their profile; the doctor then appears on that clinic's page.,To decide
-6.8,Clinic creates a doctor profile,A claimed clinic adds a doctor who is not on the site yet; a basic unclaimed doctor profile is created and linked to the clinic. The doctor can claim it later.,To decide
-7,Booking,,
-7.1,Online booking,"Paid doctors; built-in schedule; a confirmed booking is added to the doctor's connected Google or Microsoft calendar. 11 days of slots on the results card and in the chat, 15 days on the profile; ""More"" opens a date picker; a confirmation screen before booking; confirmed at once.",Phase 1
-7.2,Appointment requests,All other doctors and every clinic; pending until the provider accepts.,Phase 1
-7.3,Guest booking,No account; confirmed by an email code.,Phase 1
-7.4,Terms and Privacy consent,"Accepted once, before the first chat message or on the booking form, whichever comes first; the acceptance is recorded.",Phase 1
-7.5,Confirmation and reminders,Email to the patient and the provider.,Phase 1
-7.6,Emails in the new brand,All patient and provider emails restyled; mockups pending.,Phase 1
-7.7,Cancel,"In My appointments, until the cancellation window; inside it the patient is asked to call.",Phase 1
-7.8,Reschedule,"The patient moves the visit in My appointments: another free time for an online booking, a new request for a request. The provider can suggest another time.",Phase 1
-8,AI Health Assistant,,
-8.1,AI side panel and chat page,Opens from Search with AI; expands to the full page. No floating chat button. Guests have a message limit.,Phase 1
-8.2,Doctor suggestions,"Up to 5 cards inside the answer, matching the concern and location.",Phase 1
-8.3,Booking from the chat,Date and time chosen and confirmed inside the chat.,Phase 1
-8.4,Answer guardrails,"No diagnosis, no prescriptions; emergency and crisis answers.",Phase 1
-8.5,Chat history,"For signed-in patients who consent: search, rename, pin, delete.",Phase 1
-8.6,Chat quality,The chat is reworked and tested again before launch.,Phase 1
-8.7,Care Journeys (chat folders),Chat folders and saved results.,Phase 2
-8.8,Compliance labels and flagging in the chat,Labels on AI answers and a record of risky messages.,Phase 2
-8.9,Chat: step status and share button,Progress steps while the chat works; sharing a chat.,Phase 2
-9,Sign-up and log in,,
-9.1,Sign-up with a role,"Patient, doctor or clinic. Facilitator later.",Phase 1
-9.2,Log in and password reset,"Email, Google, Apple; reset by an email code. No phone log-in.",Phase 1
-9.3,Claim an existing profile,"Doctor or clinic, from the profile page or ""Is this you?"" at sign-up. Confirmed at once by email (on the website's domain) or by a code to the profile phone; otherwise admin review; no match: new profile.",Phase 1
-9.4,Admin review,Applications and claims not confirmed at once.,Phase 1
-9.5,Switching personal and provider accounts,One person moves between a patient and a provider account.,Phase 2
-9.6,License verification,Identity and license check for providers.,Phase 2
-10,Patient account,,
-10.1,Account settings,"Personal details, photo, password, email switches, data export, delete account. Language setting off.",Phase 1
-10.2,My appointments,Upcoming and past; reachable from the account menu.,Phase 1
-11,For providers and doctor portal,,
-11.1,For providers landing,New design; sign-up and claim buttons.,Phase 1
-11.2,Plans,"Free and Enhanced at the launch price, paid by card; prices changed in the admin. Free doctor: requests only; paid doctor: online booking and a higher place in search. Free clinic: requests and its doctors; paid clinic: a higher place in search. No tiers at launch.",Phase 1
-11.3,Doctor portal,Current portal with the new styles.,Phase 1
-11.4,"Requests, bookings, booking settings","Accept requests, see bookings, set booking mode and slots.",Phase 1
-11.5,Growth Partner plan,"Custom price, ""Schedule a call"".",Phase 2
-11.6,Pay per lead and lead counting,"Charging per lead; repeated, call and phone-tap leads.",Phase 2
-11.7,Provider edits extra profile fields,"Education, languages, awards and others edited in the portal.",Phase 2
-12,Global Care,,
-12.1,Landing pages and inquiry form,"5 static pages, no search. The form is not sent without the consent tick; inquiries go to the admin panel (later to the facilitator portal), not by email. Global Care links stay on the site.",Phase 1
-12.2,"Global Care: partners, clinic profiles, AI chat",Inquiries routed to partner facilitators; a few clinic profiles; AI chat on Global Care.,Phase 2
-12.3,Facilitator sign-up and portal,"Leads, statistics and billing for facilitators.",Phase 2
-13,Admin panel,,
-13.1,Leads and requests,"All appointment requests as leads, unclaimed profiles marked; applications, claims, edit requests. Raw data can be downloaded.",Phase 1
-13.2,Settings,"Plan prices, cancellation window, legal and footer page texts.",Phase 1
-13.3,Analytics dashboards,Dashboards and charts. Phase 1 counts are in section 3.15.,Phase 2
-14,Security,,
-14.1,Exposed keys,"The publicly downloadable package with signing keys is removed; keys replaced, affected sessions ended, misuse checked.",Phase 1
-14.2,Sign-in and password reset,Google sign-in opens only the matching account; confirmation and reset codes work once and only for their own account; no test bypass code. Existing users set a new password at launch.,Phase 1
-14.3,Sessions and attempt limits,One active session per account; a password change ends other sessions; log-in locked after repeated failed attempts; request limits on the site.,Phase 1
-14.4,Admin permissions,A manager cannot raise their own rights or open user accounts; only super admins can. Admin actions are recorded.,Phase 1
-14.5,Sensitive data in logs,"Logs keep no passwords, access tokens or health-related chat text; log storage is not public; chat text is not sent to outside tracing tools.",Phase 1
-14.6,Health data and account deletion,Booking emails and calendar invites carry no patient free text. Deleting an account removes health facts the AI kept and cancels future bookings. Guest chats are kept only for the agreed period.,Phase 1
-14.7,Payments,Deleting a provider account ends the paid subscription; each payment event is counted once; only genuine payment-provider events are accepted.,Phase 1
-14.8,Bookings at the same time,Two actions on one booking do not overwrite each other; a guest booking does not block other bookings.,Phase 1
-14.9,Web and service hardening,Only Hospital.com pages can call the service; links from data cannot run scripts; no default passwords; service keys changeable.,Phase 1
-14.10,Infrastructure access,Databases and internal services closed to the internet; staff access with two-factor login; secrets stored safely; deployments with minimal rights.,Phase 1
-14.11,Secrets in Hospital.com's account,Secrets moved to Hospital.com's own cloud account; the platform restarts without the vendor.,Phase 1
-14.12,Backups and recovery,"Database backups more often than daily, a tested restore, copies in a second region.",Phase 1
-14.13,Releases,A release goes out only after its checks pass.,Phase 1
-14.14,Redundant hosting,Databases and services keep working when one data centre fails; releases without downtime.,Phase 2
-15,Analytics,,
-15.1,Campaign tracking (UTM),"The UTM tags of the link a visitor arrived from are kept and attached to every lead: request, booking, call, click. Admin panel shows leads per campaign.",Phase 1
-15.2,Profile views,"Views of every profile, claimed and unclaimed, doctors and clinics.",Phase 1
-15.3,Phone and website clicks,Counted on the profile page and on provider cards in the AI chat.,Phase 1
-15.4,Call tracking,"Every paid provider gets a tracking number on the profile; calls go to the provider's own number. Recorded: date and time, duration, status (answered, busy, no answer, failed). Voicemail as a separate status: to confirm.",Phase 1
-15.5,AI chat metrics,"Chats started, chats that showed doctors or clinics, profile clicks from the chat. Numbers only, no chat content.",Phase 1
-15.6,Analytics table in the admin panel,"Counts per doctor and per clinic, with requests and bookings, by date range, CSV download. No outside analytics tools.",Phase 1
+#,Feature,Key logic,Phase,Design,Figma,Source,Your decision,Comment
+1,Directory data,,,,,,,
+1.1,US doctors and clinics,"Texas at launch. No new scraping. Data already collected (ZocDoc, Healthgrades and others) is cleaned and matched to public registries (NPPES, CMS, HRSA); only matched profiles are shown.",Phase 1,n/a,,Client call 09.12,Approve,
+1.2,Canada clinics,"Ontario at launch. Clinics only: no new scraping, clinics already collected (RateMDs, Yelp, Google Maps) are cleaned and checked against public lists where they exist. Collected Canadian doctors are not shown; Canadian doctors can sign up themselves.",Phase 1,n/a,,Client call 09.12,Approve,
+1.3,Data cleaning,Duplicates and wrong records removed. A doctor found on other sites but not in the registries is not shown and goes to Hospital.com for review; a registry entry not found elsewhere is not added at launch.,Phase 1,n/a,,Client call 07.12,Approve,
+1.4,Doctor and clinic links,"US: CMS records of where the doctor practices now. Canada: clinics only, no collected doctors.",Phase 1,n/a,,Client call 09.12,Approve,
+1.5,Contact data,"Phone and website from the data already collected (US phone: ZocDoc, then Google Maps, then Healthgrades). A doctor at a clinic shows the clinic's website. Email and missing fields: added by the provider after claiming.",Phase 1,n/a,,Client call 07.12,Approve,
+1.6,Profile content rules,"Texts from other sites rewritten, never copied. Slots, languages, new patients, awards, visit reasons only on claimed profiles. No photos: a placeholder is shown until the provider adds a photo after claiming. Each profile shows when its data was last checked.",Phase 1,ready,,Data spec (Hospital.com),Approve,
+1.7,Fuller data per the data spec,"Provincial registers, clinic categories and Google Maps data from the data spec, where the launch data is thin.",Phase 2,n/a,,Data spec (Hospital.com),Approve,
+1.8,More scraping after launch,"ZocDoc, Healthgrades and other sites, if the matched data leaves too few providers in a city or specialty; data for other states and provinces when the launch region grows.",Phase 2,n/a,,Client call 07.12,Approve,
+2,Whole site,,,,,,,
+2.1,New design,"Every page matches the approved Figma: desktop, tablet, mobile.",Phase 1,ready,UI Screens,Client call 30.11,Approve,
+2.2,Header and account menu,Header by role; Search with AI opens the AI panel on any page; My appointments in the account menu.,Phase 1,ready,UI Screens,Client call 08.12,Approve,
+2.3,Footer and footer pages,Footer links and social links; page texts provided by Hospital.com and edited in the admin.,Phase 1,ready,UI Screens,Client call 08.12,Approve,
+2.4,Legal and service pages,"Privacy Policy and Terms (edited in the admin), cookie banner, 404 and error pages, empty states.",Phase 1,ready,UI Screens,Sigma report D-34,Approve,
+2.5,Markets and language,Launch in Ontario and Texas. English only.,Phase 1,n/a,,Client call 09.12,Approve,
+2.6,Notification bell and browser notifications,Notifications inside the site and in the browser.,Phase 2,ready (hidden),UI Screens,Client call 04.12,Approve,
+2.7,Other regions and languages,The rest of the US and Canada after Texas and Ontario; French with Quebec providers; Spanish.,Phase 2,n/a,,Client call 09.12,Approve,
+3,Home page,,,,,,,
+3.1,Hero search,"Same search as on Find Care: one line for specialty, procedure, doctor name or clinic name, plus location and insurance filters. No specialty filter. Opens search results, not the AI chat.",Phase 1,update,Home,Client call 08.12,Approve,
+3.2,Location,"City detected from the connection, the browser is not asked; ""All locations"" when unknown. City level only.",Phase 1,update,Home,Client call 08.12,Approve,
+3.3,Specialty categories,"6 fixed categories and ""View all specialties"".",Phase 1,ready,Home,Client call 04.12,Approve,
+3.4,Other home sections,"How it works, AI Navigator, Local and Global care, For providers. Design only.",Phase 1,ready,Home,Client call 04.12,Approve,
+3.5,Search suggestions,"Specialties, procedures, doctor and clinic names while typing.",Phase 2,ready,Home,Client call 09.12,Approve,
+3.6,Voice input,Microphone in the search line and the AI panel.,Phase 2,ready (hidden),Home,Client call 08.12,Approve,
+3.7,Categories by popularity,Home categories ordered by what patients search most.,Phase 2,n/a,,Client call 04.12,Approve,
+4,Find Care and search results,,,,,,,
+4.1,Find Care search form,"Same search as on Home: specialty, procedure, doctor name or clinic name; location (city or ZIP); insurance (carrier, then plan). No specialty filter, no AI switch.",Phase 1,ready,Find Care,Client call 04.12,Approve,
+4.2,Classic search and Search with AI,"On the search results page only: a switch, off by default. Off: classic search by the typed keywords; on: AI search takes a plain description.",Phase 1,update,Find Care,Client call 08.12,Approve,
+4.3,Find Care landing blocks,"Highly rated doctors and clinics nearby; insurers block (logos from Hospital.com); ""Explore primary care"" opens results filtered to primary care.",Phase 1,ready,Find Care,Client call 04.12,Approve,
+4.4,Search results,"Providers in the chosen city (by default the city detected from the connection); no radius, no distance. List, map, filters (any day, new patients, video visits), Recommended sort. One pin for several providers at one address.",Phase 1,update,Search results,Client call 08.12,Approve,
+4.5,Search by name,"A doctor's name or a clinic's name finds that profile, in the search and in the AI chat.",Phase 1,ready,Search results,Dataforest proposal 09.12,Approve,
+4.6,Result order,"Doctors first; clinics first for clinic-based care (med spa, dental, physio, optometry).",Phase 1,update,Search results,Client call 07.12,Approve,
+4.7,Insurance filter,US locations only.,Phase 1,ready,Find Care,Figma,Approve,
+4.8,Video visits,A visit type chosen when booking; no video call on the site.,Phase 1,ready,Search results,Current product,Approve,
+4.9,Saved doctors and clinics,Bookmark on cards and profiles; a guest is sent to sign-up. Saved page in the account with Doctors and Clinics tabs. Clinics: if time allows.,Phase 1,ready,Find Care,Client call 04.12,Approve,
+4.10,SEO text under results,"The existing SEO content by city and specialty, in the new design; hidden where there is no text.",Phase 1,update,Search results,Client call 07.12,Approve,
+4.11,Insurance SEO pages and footer cross-links,Pages by insurance; about 28 footer links. Paused change request.,Phase 2,needed,,"Sigma report A-29, D-32",Approve,
+4.12,Related specialties on empty results,Suggest related specialties when nothing is found. Paused change request.,Phase 2,needed,,Sigma report A-28,Approve,
+4.13,Ranking formula,"Weighted order by match, rating and plan. Paused change request.",Phase 2,n/a,,Sigma report A-12,Approve,
+5,Doctor profile,,,,,,,
+5.1,Doctor page in the new design,"Card, About, education and credentials, conditions, insurance, location.",Phase 1,ready,UI Screens,Figma,Approve,
+5.2,Actions by plan,"Unclaimed and free: Request an appointment. Paid: the doctor sets online booking, requests only, or off. ""Show number"" opens a pop-up; a doctor listed at a clinic shows the clinic's phone unless they have their own.",Phase 1,ready,UI Screens,Client call 08.12,Approve,
+5.3,Requests on unclaimed profiles,Go to the Hospital.com admin as leads; fine print for the patient.,Phase 1,form ready; after-submit screen needed,UI Screens,Client call 08.12,Approve,
+5.4,Request edit,Replaces Request removal; edits and removals are handled by the admin. Claim: see Sign-up.,Phase 1,ready,UI Screens,Client call 08.12,Approve,
+5.5,Rating and reviews,"US: average of ZocDoc, Healthgrades and WebMD reviews; Canada: from the data already collected; plus reviews left on Hospital.com. Review texts from other sites only as a labelled AI summary.",Phase 1,ready,UI Screens,Data spec (Hospital.com),Approve,
+5.6,Patient reviews,"New functionality. After a completed visit (online booking, or a request the doctor or clinic accepted) the patient rates the doctor or clinic and writes a review (prompt in My appointments). Reviews are published at once, without admin approval, and count in the profile rating; a reported review notifies the admin. No placeholder reviews.",Phase 1,ready,UI Screens,Sigma report D-10,Approve,
+6,Clinics,,,,,,,
+6.1,Clinic page in the new design,"Card, About, services, location, opening hours.",Phase 1,ready,UI Screens,Figma,Approve,
+6.2,Clinic account and portal,Sign-up as a clinic; own requests; a simple portal at launch.,Phase 1,needed,,Client call 08.12,Approve,
+6.3,Doctors on the clinic page,"The clinic page lists its doctors; each opens the doctor's profile. Any claimed clinic links doctors for free, with no limit, without their confirmation. Doctors collected with a clinic stay shown after the clinic claims its profile.",Phase 1,needed,UI Screens,Client call 09.12,Approve,
+6.4,Clinic request form,"Every clinic, no online booking; the request goes to the clinic. When the clinic has doctors, the patient picks a preferred provider or ""any""; the clinic decides. Same for unclaimed clinics with linked doctors.",Phase 1,update,UI Screens,Client call 08.12,Approve,
+6.5,Several locations,A doctor or clinic with several locations: the patient picks the location in the request form.,Phase 1,needed,,Figma (pending),Approve,
+6.6,Accept or decline a link,"Additional scope, to estimate. A claimed doctor confirms or removes a link a clinic made to them. A claimed clinic confirms or removes a link a doctor made to it (not in the client's message, to confirm). Open: is a link shown before it is confirmed?",To decide,needed,,Client message 10.12,,
+6.7,Doctor links their clinics,"Additional scope, to estimate. A claimed doctor adds every clinic or hospital they work at to their profile; the doctor then appears on that clinic's page.",To decide,needed,,Client message 10.12,,
+6.8,Clinic creates a doctor profile,"Additional scope, to estimate. A claimed clinic adds a doctor who is not on the site yet; a basic unclaimed doctor profile is created and linked to the clinic. The doctor can claim it later.",To decide,needed,,Client message 10.12,,
+7,Booking,,,,,,,
+7.1,Online booking,"Paid doctors; built-in schedule; a confirmed booking is added to the doctor's connected Google or Microsoft calendar. 11 days of slots on the results card and in the chat, 15 days on the profile; ""More"" opens a date picker; a confirmation screen before booking; confirmed at once.",Phase 1,update,UI Screens,Client call 08.12,Approve,
+7.2,Appointment requests,All other doctors and every clinic; pending until the provider accepts.,Phase 1,ready,UI Screens,Client call 08.12,Approve,
+7.3,Guest booking,No account; confirmed by an email code.,Phase 1,ready,UI Screens,Current product,Approve,
+7.4,Terms and Privacy consent,"Accepted once, before the first chat message or on the booking form, whichever comes first; the acceptance is recorded.",Phase 1,ready,UI Screens,"Sigma report D-02, D-24",Approve,
+7.5,Confirmation and reminders,Email to the patient and the provider. No SMS to patients.,Phase 1,needed,,Client call 04.12,Approve,
+7.6,Emails in the new brand,All patient and provider emails restyled; mockups pending.,Phase 1,needed,,Client call 04.12,Approve,
+7.7,Cancel,"In My appointments, until the cancellation window; inside it the patient is asked to call.",Phase 1,ready,UI Screens,Current product,Approve,
+7.8,Reschedule,"New functionality: the patient moves the visit in My appointments: another free time for an online booking, a new request for a request. The provider can suggest another time.",Phase 1,ready,UI Screens,Client call 08.12,Approve,
+8,AI Health Assistant,,,,,,,
+8.1,AI side panel and chat page,Opens from Search with AI; expands to the full page. No floating chat button. Guests have a message limit.,Phase 1,update,UI Screens,Client call 08.12,Approve,
+8.2,Doctor suggestions,"Up to 5 cards inside the answer, matching the concern and location.",Phase 1,ready,UI Screens,Client call 04.12,Approve,
+8.3,Booking from the chat,Date and time chosen and confirmed inside the chat.,Phase 1,update,UI Screens,Client call 04.12,Approve,
+8.4,Answer guardrails,"No diagnosis, no prescriptions; emergency and crisis answers.",Phase 1,n/a,,Legal guardrails,Approve,
+8.5,Chat history,"For signed-in patients who consent: search, rename, pin, delete.",Phase 1,ready,UI Screens,Current product,Approve,
+8.6,Chat quality,The chat is reworked and tested again before launch.,Phase 1,n/a,,Client call 30.11,Approve,
+8.7,Care Journeys (chat folders),Chat folders and saved results.,Phase 2,ready (hidden),UI Screens,Client call 04.12,Approve,
+8.8,Compliance labels and flagging in the chat,Labels on AI answers and a record of risky messages.,Phase 2,n/a,,Sigma report D-36,Approve,
+8.9,Chat: step status and share button,Progress steps while the chat works; sharing a chat. Paused change request.,Phase 2,needed,,"Sigma report D-35, D-38",Approve,
+9,Sign-up and log in,,,,,,,
+9.1,Sign-up with a role,"Patient, doctor or clinic. Facilitator later.",Phase 1,needed,,Client call 08.12,Approve,
+9.2,Log in and password reset,"Email, Google, Apple; reset by an email code. No phone log-in.",Phase 1,ready,UI Screens,Client call 08.12,Approve,
+9.3,Claim an existing profile,"Doctor or clinic, from the profile page or ""Is this you?"" at sign-up. Confirmed at once, without admin review, by email (on the website's domain) or by a code to the profile phone; otherwise admin review; no match: new profile.",Phase 1,needed,,Client call 08.12,Approve,
+9.4,Admin review,Applications and claims not confirmed at once.,Phase 1,needed,,Client call 08.12,Approve,
+9.5,Switching personal and provider accounts,One person moves between a patient and a provider account.,Phase 2,n/a,,Client call 04.12,Approve,
+9.6,License verification,Identity and license check for providers. Paused change request.,Phase 2,needed,,Sigma report D-25,Approve,
+10,Patient account,,,,,,,
+10.1,Account settings,"Personal details, photo, password, email switches, data export, delete account. Language setting off.",Phase 1,ready,UI Screens,Client call 04.12,Approve,
+10.2,My appointments,Upcoming and past; reachable from the account menu.,Phase 1,ready,UI Screens,Client call 04.12,Approve,
+11,For providers and doctor portal,,,,,,,
+11.1,For providers landing,"New design; sign-up and claim buttons (""Claim your profile"" may become ""Become a provider"").",Phase 1,ready,For providers,Client call 08.12,Approve,
+11.2,Plans,"Free and Enhanced at the launch price, paid by card; prices changed in the admin. Free doctor: requests only; paid doctor: online booking and a higher place in search. Free clinic: requests and its doctors; paid clinic: a higher place in search. No tiers at launch. Needs Stripe access.",Phase 1,needed,For providers,Client call 09.12,Approve,
+11.3,Doctor portal,Current portal with the new styles; designers need access to it.,Phase 1,needed,,Client call 04.12,Approve,
+11.4,"Requests, bookings, booking settings","Accept requests, see bookings, set booking mode and slots.",Phase 1,needed,,Client call 04.12,Approve,
+11.5,Growth Partner plan,"Custom price, ""Schedule a call"". Paused change request.",Phase 2,ready,For providers,Sigma report D-27,Approve,
+11.6,Pay per lead and lead counting,"Charging per lead; repeated, call and phone-tap leads. Paused change request.",Phase 2,n/a,,Sigma report D-29 to D-31,Approve,
+11.7,Provider edits extra profile fields,"Education, languages, awards and others edited in the portal. Paused change request.",Phase 2,needed,,Sigma report D-26,Approve,
+12,Global Care,,,,,,,
+12.1,Landing pages and inquiry form,"5 static pages, no search. The form is not sent without the consent tick; inquiries go to the admin panel (later to the facilitator portal), not by email. Global Care links stay on the site.",Phase 1,update,UI Screens,Client call 07.12,Approve,
+12.2,"Global Care: partners, clinic profiles, AI chat",Inquiries routed to partner facilitators; a few clinic profiles; AI chat on Global Care.,Phase 2,n/a,,Client call 30.11,Approve,
+12.3,Facilitator sign-up and portal,"Leads, statistics and billing for facilitators. Hospital.com asked for an estimate to decide whether to take it earlier.",Phase 2,ready,,Client call 09.12,Approve,
+13,Admin panel,,,,,,,
+13.1,Leads and requests,"All appointment requests as leads, unclaimed profiles marked; applications, claims, edit requests. Raw data can be downloaded.",Phase 1,n/a,,Client call 09.12,Approve,
+13.2,Settings,"Plan prices, cancellation window, legal and footer page texts.",Phase 1,n/a,,Current product,Approve,
+13.3,Analytics,Dashboards and charts. Phase 1 counts are in section 15.,Phase 2,n/a,,Client call 30.11,Approve,
+14,Security,,,,,,,
+14.1,Exposed keys,"The publicly downloadable package with signing keys is removed; keys replaced, affected sessions ended, misuse checked.",Phase 1,n/a,,Sigma report GAP-01,Approve,
+14.2,Sign-in and password reset,Google sign-in opens only the matching account; confirmation and reset codes work once and only for their own account; no test bypass code. Existing users set a new password at launch.,Phase 1,n/a,,"Sigma report E-01 to E-04, E-16",Approve,
+14.3,Sessions and attempt limits,One active session per account; a password change ends other sessions; log-in locked after repeated failed attempts; request limits on the site.,Phase 1,n/a,,"Sigma report D-03, D-18",Approve,
+14.4,Admin permissions,A manager cannot raise their own rights or open user accounts; only super admins can. Admin actions are recorded.,Phase 1,n/a,,"Sigma report E-05, E-06, E-17",Approve,
+14.5,Sensitive data in logs,"Logs keep no passwords, access tokens or health-related chat text; log storage is not public; chat text is not sent to outside tracing tools.",Phase 1,n/a,,"Sigma report E-12 to E-14, E-21",Approve,
+14.6,Health data and account deletion,Booking emails and calendar invites carry no patient free text. Deleting an account removes health facts the AI kept and cancels future bookings. Guest chats are kept only for the agreed period.,Phase 1,n/a,,"Sigma report E-18 to E-20, E-25",Approve,
+14.7,Payments,Deleting a provider account ends the paid subscription; each payment event is counted once; only genuine payment-provider events are accepted.,Phase 1,n/a,,Sigma report E-07 to E-09,Approve,
+14.8,Bookings at the same time,Two actions on one booking do not overwrite each other; a guest booking does not block other bookings.,Phase 1,n/a,,"Sigma report E-10, E-11",Approve,
+14.9,Web and service hardening,Only Hospital.com pages can call the service; links from data cannot run scripts; no default passwords; service keys changeable.,Phase 1,n/a,,"Sigma report E-15, E-22 to E-24",Approve,
+14.10,Infrastructure access,Databases and internal services closed to the internet; staff access with two-factor login; secrets stored safely; deployments with minimal rights.,Phase 1,n/a,,"Sigma report GAP-02, GAP-04, GAP-07 to GAP-09, GAP-16, GAP-18",Approve,
+14.11,Secrets in Hospital.com's account,Secrets moved to Hospital.com's own cloud account; the platform restarts without the vendor.,Phase 1,n/a,,Sigma report GAP-05,Approve,
+14.12,Backups and recovery,"Database backups more often than daily, a tested restore, copies in a second region.",Phase 1,n/a,,Sigma report GAP-12 to GAP-14,Approve,
+14.13,Releases,A release goes out only after its checks pass.,Phase 1,n/a,,"Sigma report C-09, C-12, F-06",Approve,
+14.14,Redundant hosting,Databases and services keep working when one data centre fails; releases without downtime.,Phase 2,n/a,,Sigma report GAP-15,Approve,
+15,Analytics,,,,,,,
+15.1,Campaign tracking (UTM),"The UTM tags of the link a visitor arrived from are kept and attached to every lead: request, booking, call, click. Admin panel shows leads per campaign.",Phase 1,n/a,,Client message 10.12,,
+15.2,Profile views,"Views of every profile, claimed and unclaimed, doctors and clinics.",Phase 1,n/a,,Client message 10.12,,
+15.3,Phone and website clicks,Counted on the profile page and on provider cards in the AI chat.,Phase 1,n/a,,Client message 10.12,,
+15.4,Call tracking,"Every paid provider gets a tracking number on the profile; calls go to the provider's own number. Recorded: date and time, duration, status (answered, busy, no answer, failed). Voicemail as a separate status: to confirm.",Phase 1,n/a,,Client message 10.12,,
+15.5,AI chat metrics,"Chats started, chats that showed doctors or clinics, profile clicks from the chat. Numbers only, no chat content.",Phase 1,n/a,,Client message 10.12,,
+15.6,Analytics table in the admin panel,"Counts per doctor and per clinic, with requests and bookings, by date range, CSV download. No outside analytics tools.",Phase 1,n/a,,Client message 10.12,,
