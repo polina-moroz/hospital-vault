@@ -1,14 +1,13 @@
-# SRS v3.0 build
+# SRS v3.1 build
 
-Google Doc: https://docs.google.com/document/d/1dAT9i8s5YOmXfNCphIcuPbk4SFXOG994enDUdFBti7Q/edit (copy of SRS v2.4, content replaced).
+Google Doc: https://docs.google.com/document/d/1dAT9i8s5YOmXfNCphIcuPbk4SFXOG994enDUdFBti7Q/edit (same Doc as v3.0, content replaced; earlier versions in the Doc history).
 
-- Sections 1-2: [intro.md](intro.md), written by hand.
-- Section 3: generated from hospital_ba live/pages 00-16 by [build.py](build.py): status and WBS tags dropped, internal links turned into plain text, page definitions collected into 1.3.
-- Sections 4-9: [tail.md](tail.md), rewritten by hand; [TBD] and [Phase 2] marks. Appendix A from [srs-v2.4-source.md](srs-v2.4-source.md).
-- Section 3 rules whose exact ID has an open question get a [TBD] mark.
+- Section 3 follows the MVP feature list ([features.csv](features.csv), copy of the Google Sheet "Hospital.com MVP feature list"): one subsection per feature, same numbers, phase per feature (Phase 1 = MVP, Phase 2, To decide = TBD).
+- Rules come from hospital_ba live/pages; [build31.py](build31.py) maps each requirement section (and some single rules) to a feature. A new section prefix in hospital_ba needs a line in its SEC map, or the build stops.
+- Acceptance criteria, user stories and status/WBS tags are not carried. Open questions without an "Until answered" default go to section 9; questions with a default and "To confirm with the client" blocks are not carried.
+- Sections 1-2: [intro31.md](intro31.md); sections 4-8: [tail31.md](tail31.md); change log: [appendix31.md](appendix31.md).
+- Output is HTML with compact styles (Arial 10/9 pt, 1.15 line spacing, fixed column widths), uploaded in place of the Doc content. Header and footer are not kept by the upload.
 
-Rebuild: `bash .claude/hooks/kit-python.sh "<this folder>/build.py" <hospital_ba>/live/pages "<this folder>/srs-v2.4-source.md" "<this folder>/intro.md" (tail.md is read from the same folder) <out.md>`, then upload the result to the same Doc.
+Rebuild: `bash .claude/hooks/kit-python.sh "<this folder>/build31.py" <hospital_ba>/live/pages ~/.workspace-mcp/attachments/srs31.html`, then replace the Doc content with that file (google-workspace update_drive_file, source_format html).
 
-Header and footer of v2.4 (Confidential, page numbers) are lost after the upload.
-
-Open questions of section 3 are filtered by [decisions.py](decisions.py) against [oq.txt](oq.txt) (the question list of the pages as of 2026-12-11): K kept, D dropped, R turned into a statement under "Details". When the pages' open questions change, regenerate oq.txt and update decisions.py. "To confirm with the client" blocks are not carried into the SRS. Title, page breaks before top sections and the header are set in the Doc after each upload.
+v3.0 files (build.py, decisions.py, oq.txt, intro.md, tail.md, fmtops.py) are kept for history.
