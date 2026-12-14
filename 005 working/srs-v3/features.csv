@@ -44,25 +44,25 @@
 5.3,Requests on unclaimed profiles,Go to the Hospital.com admin as leads; fine print for the patient.,Phase 1
 5.4,Request edit,Replaces Request removal; edits and removals are handled by the admin. Claim: see Sign-up.,Phase 1
 5.5,Rating and reviews,"US: average of ZocDoc, Healthgrades and WebMD reviews; Canada: from the data already collected; plus reviews left on Hospital.com. Review texts from other sites only as a labelled AI summary.",Phase 1
-5.6,Patient reviews,After a completed visit the patient rates the doctor or clinic and writes a review (prompt in My appointments). Reviews appear after admin approval and count in the profile rating. No placeholder reviews.,Phase 1
+5.6,Patient reviews,"After a completed visit (online booking, or a request the doctor or clinic accepted) the patient rates the doctor or clinic and writes a review in My appointments. Reviews are published at once and count in the profile rating; a reported review notifies the admin. No placeholder reviews.",Phase 1
 6,Clinics,,
 6.1,Clinic page in the new design,"Card, About, services, location, opening hours.",Phase 1
 6.2,Clinic account and portal,Sign-up as a clinic; own requests; a simple portal at launch.,Phase 1
 6.3,Doctors on the clinic page,"The clinic page lists its doctors; each opens the doctor's profile. Any claimed clinic links doctors for free, with no limit, without their confirmation. Doctors collected with a clinic stay shown after the clinic claims its profile.",Phase 1
 6.4,Clinic request form,"Every clinic, no online booking; the request goes to the clinic. When the clinic has doctors, the patient picks a preferred provider or ""any""; the clinic decides. Same for unclaimed clinics with linked doctors.",Phase 1
 6.5,Several locations,A doctor or clinic with several locations: the patient picks the location in the request form.,Phase 1
-6.6,Accept or decline a link,"A claimed doctor confirms or removes a link a clinic made to them. A claimed clinic confirms or removes a link a doctor made to it. Open: is a link shown before it is confirmed?",To decide
-6.7,Doctor links their clinics,"A claimed doctor adds every clinic or hospital they work at to their profile; the doctor then appears on that clinic's page.",To decide
-6.8,Clinic creates a doctor profile,"A claimed clinic adds a doctor who is not on the site yet; a basic unclaimed doctor profile is created and linked to the clinic. The doctor can claim it later.",To decide
+6.6,Accept or decline a link,A claimed doctor confirms or removes a link a clinic made to them. A claimed clinic confirms or removes a link a doctor made to it. Open: is a link shown before it is confirmed?,To decide
+6.7,Doctor links their clinics,A claimed doctor adds every clinic or hospital they work at to their profile; the doctor then appears on that clinic's page.,To decide
+6.8,Clinic creates a doctor profile,A claimed clinic adds a doctor who is not on the site yet; a basic unclaimed doctor profile is created and linked to the clinic. The doctor can claim it later.,To decide
 7,Booking,,
-7.1,Online booking,"Paid doctors; built-in schedule; a confirmed booking is added to the doctor's connected Google or Microsoft calendar. About 10 days of slots, ""More"" opens a date picker; a confirmation screen before booking; confirmed at once.",Phase 1
+7.1,Online booking,"Paid doctors; built-in schedule; a confirmed booking is added to the doctor's connected Google or Microsoft calendar. 11 days of slots on the results card and in the chat, 15 days on the profile; ""More"" opens a date picker; a confirmation screen before booking; confirmed at once.",Phase 1
 7.2,Appointment requests,All other doctors and every clinic; pending until the provider accepts.,Phase 1
 7.3,Guest booking,No account; confirmed by an email code.,Phase 1
 7.4,Terms and Privacy consent,"Accepted once, before the first chat message or on the booking form, whichever comes first; the acceptance is recorded.",Phase 1
-7.5,Confirmation and reminders,Email to the patient and the provider; SMS to the patient.,Phase 1
+7.5,Confirmation and reminders,Email to the patient and the provider.,Phase 1
 7.6,Emails in the new brand,All patient and provider emails restyled; mockups pending.,Phase 1
 7.7,Cancel,"In My appointments, until the cancellation window; inside it the patient is asked to call.",Phase 1
-7.8,Reschedule,The patient moves the visit to another free time in My appointments.,Phase 1
+7.8,Reschedule,"The patient moves the visit in My appointments: another free time for an online booking, a new request for a request. The provider can suggest another time.",Phase 1
 8,AI Health Assistant,,
 8.1,AI side panel and chat page,Opens from Search with AI; expands to the full page. No floating chat button. Guests have a message limit.,Phase 1
 8.2,Doctor suggestions,"Up to 5 cards inside the answer, matching the concern and location.",Phase 1
@@ -76,7 +76,7 @@
 9,Sign-up and log in,,
 9.1,Sign-up with a role,"Patient, doctor or clinic. Facilitator later.",Phase 1
 9.2,Log in and password reset,"Email, Google, Apple; reset by an email code. No phone log-in.",Phase 1
-9.3,Claim an existing profile,"Doctor or clinic, from the profile page or ""Is this you?"" at sign-up. Confirmed by email (clinic: on its domain) or phone; otherwise admin review; no match: new profile.",Phase 1
+9.3,Claim an existing profile,"Doctor or clinic, from the profile page or ""Is this you?"" at sign-up. Confirmed at once by email (on the website's domain) or by a code to the profile phone; otherwise admin review; no match: new profile.",Phase 1
 9.4,Admin review,Applications and claims not confirmed at once.,Phase 1
 9.5,Switching personal and provider accounts,One person moves between a patient and a provider account.,Phase 2
 9.6,License verification,Identity and license check for providers.,Phase 2
@@ -84,7 +84,7 @@
 10.1,Account settings,"Personal details, photo, password, email switches, data export, delete account. Language setting off.",Phase 1
 10.2,My appointments,Upcoming and past; reachable from the account menu.,Phase 1
 11,For providers and doctor portal,,
-11.1,For providers landing,"New design; sign-up and claim buttons.",Phase 1
+11.1,For providers landing,New design; sign-up and claim buttons.,Phase 1
 11.2,Plans,"Free and Enhanced at the launch price, paid by card; prices changed in the admin. Free doctor: requests only; paid doctor: online booking and a higher place in search. Free clinic: requests and its doctors; paid clinic: a higher place in search. No tiers at launch.",Phase 1
 11.3,Doctor portal,Current portal with the new styles.,Phase 1
 11.4,"Requests, bookings, booking settings","Accept requests, see bookings, set booking mode and slots.",Phase 1
@@ -92,7 +92,7 @@
 11.6,Pay per lead and lead counting,"Charging per lead; repeated, call and phone-tap leads.",Phase 2
 11.7,Provider edits extra profile fields,"Education, languages, awards and others edited in the portal.",Phase 2
 12,Global Care,,
-12.1,Landing pages and inquiry form,"5 static pages, no search. The form is not sent without the consent tick; inquiries go to the admin and by email to Hospital.com. Global Care links stay on the site.",Phase 1
+12.1,Landing pages and inquiry form,"5 static pages, no search. The form is not sent without the consent tick; inquiries go to the admin panel (later to the facilitator portal), not by email. Global Care links stay on the site.",Phase 1
 12.2,"Global Care: partners, clinic profiles, AI chat",Inquiries routed to partner facilitators; a few clinic profiles; AI chat on Global Care.,Phase 2
 12.3,Facilitator sign-up and portal,"Leads, statistics and billing for facilitators.",Phase 2
 13,Admin panel,,
