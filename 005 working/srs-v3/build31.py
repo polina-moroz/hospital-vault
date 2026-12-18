@@ -38,7 +38,7 @@ SEC = {
  'ANL-EVT': '15.2', 'ANL-CALL': '15.4', 'ANL-CHAT': '15.5', 'ANL-ADM': '15.6',
  'PCAB-TAB': '11.3', 'PCAB-ACC': '11.3', 'PCAB-LOC': '6.5', 'PCAB-SCH': '11.4', 'PCAB-APT': '11.4',
  'PCAB-CAL': '11.4', 'PCAB-OVR': '11.3', 'PCAB-HOME': '11.3', 'PCAB-REV': '5.6', 'PCAB-BIL': '11.2',
- 'CCAB-TAB': '6.2', 'CCAB-ACC': '6.2', 'CCAB-TEAM': '6.3', 'CCAB-REQ': '6.2',
+ 'CCAB-TAB': '6.2', 'CCAB-ACC': '6.2', 'CCAB-TEAM': '6.3', 'CCAB-REQ': '6.2', 'CCAB-REV': '5.6', 'ADM-REV': '5.6', 'ANL-SRC': '15.2',
  'ADM-ROLE': '14.4', 'ADM-USR': '13.1', 'ADM-APP': '9.4', 'ADM-EDIT': '5.4', 'ADM-REM': '5.4', 'ADM-CLM': '9.4',
  'ADM-CLN': '13.1', 'ADM-LEAD': '13.1', 'ADM-PAY': '13.2', 'ADM-SET': '13.2', 'ADM-CHAT': '13.1',
  'NTF-GEN': '7.6', 'NTF-LIST': '7.6',
